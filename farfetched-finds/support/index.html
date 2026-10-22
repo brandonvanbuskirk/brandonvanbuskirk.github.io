@@ -41,7 +41,7 @@
         <p class="eyebrow">Support</p>
         <h1>Let’s get you back on the hunt.</h1>
         <p class="lede">Start with the quick fixes below. If the issue continues, send a support request with enough detail to reproduce it.</p>
-        <p class="updated">Updated September 16, 2026 · Scoring engine 1</p>
+        <p class="updated">Updated October 22, 2026 · Scoring engine <span data-game-fact="scoring.releaseVersion">1</span></p>
         <div class="actions">
           <a class="button primary" href="mailto:farfetchedfindssupport@gmail.com?subject=Farfetched%20Finds%20Support">Email support</a>
           <a class="button secondary" href="../privacy/">Privacy Policy</a>
@@ -69,17 +69,47 @@
         <h2 id="quick-help">Quick help</h2>
         <div class="faq">
           <details>
+            <summary>How do I log a find with Siri?</summary>
+            <p>First open Farfetched Finds, finish setup, choose the scout to credit, and check the saved city or region at the top of <strong>Quick Log</strong>. Open the updated app once before using its Siri shortcuts. Then try “Siri, log a Texas plate in Farfetched Finds,” “Siri, log a tow truck in Farfetched Finds,” or “Siri, log 5 buses in Farfetched Finds.” The app also provides actions in Apple’s Shortcuts app.</p>
+            <p>Siri saves the find and its points for the current scout without requiring Farfetched Finds to be in the foreground. It uses the saved logging location, not a new GPS fix. That place does not follow your journey, so update it in the app as you travel. iOS may require you to unlock your device. Siri recognition and availability depend on Apple’s services.</p>
+            <p>A recognized plate-only or color-only command uses Car if you omit the vehicle. An omitted color uses Gray / Silver. A recognized vehicle or color command without a plate uses the state or region of the saved logging location; there is no separate home-state setting. A plate command without a resolved origin, or a vehicle command without a resolved vehicle, is rejected by the app without saving. Use a specific origin name when a name could refer to more than one place.</p>
+            <p>Quantities from 1 to 20 save as one grouped find with combined points. Check the spoken confirmation and review the find later to correct any details Siri misunderstood. If Siri cannot find the app’s action, open Shortcuts, look for Farfetched Finds actions, and supply the fields there. If Siri cannot confirm a save, check Updates before trying again to avoid a duplicate. Use voice commands only when safe and permitted; park before correcting details on screen.</p>
+          </details>
+          <details>
+            <summary>Can I log several matching vehicles at once?</summary>
+            <p>In Quick Log, open <strong>Options</strong> and set <strong>Quantity</strong> from 1 to 20. Use this for vehicles with the same plate origin, vehicle type, color, and other selected details. The app saves one find and one Updates card, multiplying the per-vehicle points by the quantity. You can edit the grouped find later. Use separate finds when the details differ.</p>
+            <p>Construction choices include <strong>Excavator</strong> and <strong>Loader / backhoe</strong>. Loader / backhoe includes skid-steer loaders, backhoes, and wheel loaders.</p>
+          </details>
+          <details>
+            <summary>Where are older and alternate plate designs?</summary>
+            <p>Select the plate’s state, province, territory, or country, then use <strong>Browse designs</strong> in the plate section. It opens the older and alternate designs for that issuer. Select a design only when you recognize it; the general origin is enough to save a find. The catalog includes plates from around the world, but does not contain every historical or specialty design.</p>
+          </details>
+          <details>
+            <summary>Who owns a scout, and what happens when I join a Family Party?</summary>
+            <p>Your account owns your claimed scout. Selecting a different scout to credit a find does not change your identity. Only a claimed scout’s owner can change its name, avatar, and featured finds; group members can manage unclaimed scouts. Find editing follows its logger, credited scout, and sharing permissions. Hosting a group does not automatically grant control of another person’s imported history.</p>
+            <p>Join with your own scout or request an unclaimed scout already in the group. Claiming a group scout requires host approval and confirmation of the permanent history merge. Your personal history and that scout’s group history become one collection, including finds logged while the request was pending. Leaving later does not undo that merge. The same saved find is counted once when histories overlap.</p>
+            <p>Bringing your own scout shares its history with the group. Other local, unclaimed scouts are imported only when selected and approved by the host. Unselected collections stay private. A group supports up to 20 active scouts; retained history from departed members does not use an active place.</p>
+          </details>
+          <details>
+            <summary>What happens when I leave a group or change iCloud accounts?</summary>
+            <p>Leaving preserves a personal collection after the app retrieves available shared changes and sends queued changes. History retained from the group can be read-only while you are away. Rejoining reconnects your owned scout and its history without adding a second copy of the same find. A host ends the group instead of transferring it; another person can create a new one.</p>
+            <p>Removing access does not recall copies already shared, downloaded, backed up, or exported. Devices apply membership changes as they reconnect. A departed member is not guaranteed changes uploaded after departure. When iCloud accounts change, the app pauses the previous account’s sharing work; reconnect the correct account before continuing. Restoring an older backup does not bypass current ownership or group permissions.</p>
+          </details>
+
+          <details>
             <summary>GPS is not finding my location</summary>
             <p>Make sure Location Services is enabled for Farfetched Finds in iOS Settings and that the app is allowed to use location while open. Try again outdoors or near a window. You can always choose City / Region and log the find manually without GPS.</p>
           </details>
           <details>
             <summary>How is a find scored?</summary>
-            <p>Scoring engine 1 runs entirely on the device. It weighs distance from the plate’s home boundary, registered-vehicle supply, nearby regional connections, isolation, and border or water travel barriers. Hawaii and other origins that require vehicle shipping use a shared shipping model.</p>
-            <p>Named plate designs, eligible rare colors, and unusual vehicle types can add whole-point bonuses. Attribute rarity uses the plate’s origin, with national proxies where regional data is unavailable. Attributes estimated at 2.5% or more of the origin fleet earn no rarity bonus. Below that, a shared rarity curve adjusts for road exposure and noticeability, with no general upper cap or guaranteed minimum award. These are game estimates, not measured odds of seeing a vehicle. Generic plate categories and unknown designs do not receive a guessed design bonus. Vanity and accessibility add zero points. California-origin logging trucks earn 44 vehicle-type points wherever they are found.</p>
-            <p>Motorized trikes and autocycles earn 60 vehicle-type points, armored vehicles 300, and oversized loads 50. Small enclosed parking-enforcement buggies with three or four wheels earn 14; full-size parking-patrol vehicles use their ordinary categories. These are explicit game awards. Police, fire, ambulance, and parking-buggy awards automatically include the government scoring component without a second bonus. Other vehicles need an identifiable Government / Exempt plate for +2.</p>
-            <p>Pink paint adds 111 points, purple 6, yellow 3, gold or orange 2, and a custom multicolored finish 10. Green, brown, beige, and tan add zero. Color bonuses apply to eligible personal-vehicle categories; commercial, service, armored, and oversized vehicles receive no color bonus. Identified tribal/member plate programs use provisional population-based fleet estimates and count once; state travel points require a supported registration geography. An unidentified tribal plate receives no guessed program or origin bonus.</p>
-            <p>A vehicle with no plate earns 25 points as a special discovery, plus eligible vehicle and color bonuses. No origin or personalized-plate bonus applies. The label describes the missing plate without making a claim about legality.</p>
-            <p>Each find adds its origin, plate-detail, eligible color, and vehicle-type points without a combination multiplier. Collectible achievement plates do not add numerical points. A zero-point find still counts toward your collection. An explicitly selected city’s state is treated as the spotting region, including near coastlines and state borders. Earlier finds may be updated when a scoring revision is applied on opening, restoring, or synchronizing saved data, using their saved distance and coarse region. Simply reconnecting to the internet does not change a score.</p>
+            <p>Scoring engine <span data-game-fact="scoring.releaseVersion">1</span> runs entirely on the device. It weighs distance from the plate’s home boundary, registered-vehicle supply, nearby regional connections, isolation, and border or water travel barriers. Hawaii and other origins that require vehicle shipping use a shared shipping model.</p>
+            <p>Named plate designs, eligible rare colors, and unusual vehicle types can add whole-point bonuses. Attribute rarity uses the plate’s origin, with national proxies where regional data is unavailable. Attributes estimated at <span data-game-fact="rarity.thresholdPercent">2.5</span>% or more of the origin fleet earn no rarity bonus. Below that, a shared rarity curve adjusts for road exposure and noticeability, with no general upper cap or guaranteed minimum award. These are game estimates, not measured odds of seeing a vehicle. Generic plate categories and unknown designs do not receive a guessed design bonus. Vanity and accessibility add zero points. California-origin logging trucks earn <span data-game-fact="vehicle.loggingTruck">44</span> vehicle-type points wherever they are found.</p>
+            <p>Motorized trikes and autocycles are included in Motorcycle and use its score. Armored vehicles earn <span data-game-fact="vehicle.armoredVehicle">300</span> vehicle-type points, and oversized loads earn <span data-game-fact="vehicle.oversizedLoad">50</span>. Small enclosed parking-enforcement buggies with three or four wheels earn <span data-game-fact="vehicle.parkingEnforcement">14</span>; full-size parking-patrol vehicles use their ordinary categories. The armored, oversized-load, and parking-buggy amounts are explicit game awards. Police, fire, ambulance, and parking-buggy awards automatically include the government scoring component without a second bonus. Other vehicles need an identifiable Government / Exempt plate for +<span data-game-fact="plate.government">2</span>.</p>
+            <p><strong>Bus</strong> includes city buses, school buses, motorcoaches, and shuttle buses. <strong>Van / minivan</strong> includes passenger and cargo vans; camper vans belong under RV / motorhome. Select Commercial / fleet van for a work van: its color earns the usual color bonus. Box trucks earn <span data-game-fact="vehicle.boxTruck">1</span> vehicle point plus the usual color bonus. Dump trucks, concrete mixers, tow trucks, garbage / recycling trucks, and mobile cranes have their own categories. Garbage / recycling trucks earn <span data-game-fact="vehicle.garbageRecyclingTruck">12</span> vehicle points, calibrated for their visibility while working.</p>
+            <p>Mail trucks, package-delivery trucks, bucket trucks, food trucks, and road rollers also have their own categories. Their vehicle bonuses are <span data-game-fact="vehicle.mailTruck">16</span>, <span data-game-fact="vehicle.packageTruck">10</span>, <span data-game-fact="vehicle.bucketTruck">12</span>, <span data-game-fact="vehicle.foodTruck">15</span>, and <span data-game-fact="vehicle.roadRoller">41</span> points respectively. A bucket truck lifts a worker in a basket; a mobile crane lifts loads with a hook. Mail, package, and garbage truck awards use documented fleet estimates and mileage, divided by 1.5 for visibility before rounding. Food trucks retain a fixed game award; bucket trucks and road rollers use documented fleet proxies. Color points add to these vehicle awards. Recognizable news trucks and vans have a separate category worth <span data-game-fact="vehicle.newsTruck">576</span> vehicle points as an explicit game award informed by historical fleet estimates. They do not require a satellite dish, and their color points add to the vehicle award.</p>
+            <p>Pink paint adds <span data-game-fact="color.pink">111</span> points, purple <span data-game-fact="color.purple">6</span>, yellow <span data-game-fact="color.yellow">3</span>, gold or orange <span data-game-fact="color.gold">2</span>, and a custom multicolored finish <span data-game-fact="color.multicoloredRainbow">10</span>. Green, brown, beige, and tan add zero. Color bonuses apply to every vehicle type, including commercial and service vehicles and oversized loads. A pink package truck with a regular local plate earns <span data-game-fact="example.localPlate">0</span> plate + <span data-game-fact="color.pink">111</span> color + <span data-game-fact="vehicle.packageTruck">10</span> vehicle = <span data-game-fact="example.pinkPackageTotal">121</span> points. Identified tribal/member plate programs use provisional population-based fleet estimates and count once; state travel points require a supported registration geography. An unidentified tribal plate receives no guessed program or origin bonus.</p>
+            <p>A vehicle with no plate earns <span data-game-fact="plate.missing">17</span> points as a special discovery, plus eligible vehicle and color bonuses. Mail trucks default to No plate and receive their <span data-game-fact="vehicle.mailTruck">16</span> vehicle points plus color points, with no extra missing-plate bonus. Choose a plate if one is present. No origin or personalized-plate bonus applies. The label describes the missing plate without making a claim about legality.</p>
+            <p>Each find adds its origin, plate-detail, color, and vehicle-type points without a combination multiplier. Collectible achievement plates do not add numerical points. A zero-point find still counts toward your collection. An explicitly selected city’s state is treated as the spotting region, including near coastlines and state borders. Earlier finds may be updated when a scoring revision is applied on opening, restoring, or synchronizing saved data, using their saved distance and coarse region. Simply reconnecting to the internet does not change a score.</p>
           </details>
           <details>
             <summary>Why did my find earn zero points?</summary>
@@ -87,7 +117,7 @@
           </details>
           <details>
             <summary>How do I log an oversized load?</summary>
-            <p>Choose <strong>Oversized load</strong> as the vehicle type. It is one discovery worth 50 vehicle-type points, including house or mobile-home transports. You do not need to identify the vehicle carrying it. Eligible origin and plate details can still add points, but a second carrier-type award and a color bonus do not apply.</p>
+            <p>Choose <strong>Oversized load</strong> as the vehicle type. It is one discovery worth 50 vehicle-type points, including house or mobile-home transports. You do not need to identify the vehicle carrying it. Origin, plate details, and color can still add points; a second carrier-type award does not apply.</p>
           </details>
           <details>
             <summary>Why does a custom plate stay in Quick Log?</summary>
@@ -107,7 +137,7 @@
           </details>
           <details>
             <summary>What does Full Game unlock, and how do I restore it?</summary>
-            <p>The free road test includes twenty saved finds and one trip. Full Game is a one-time purchase for unlimited finds and trips and Family Party hosting. Collections, profiles, viewing and editing existing finds, backups, and joining an invited party stay free. There are no ads or subscription.</p>
+            <p>The free road test includes <span data-game-fact="access.freeFindLimit">20</span> saved finds per logging account and one trip. A find you log uses your allowance, even when credited to another scout. Finds received from other members do not use your allowance. Editing, deleting, changing groups, or restoring an older backup does not reset used finds. A grouped quantity saved as one find uses one allowance entry. Full Game is a one-time purchase for unlimited finds and trips and Family Party hosting. Collections, profiles, viewing and editing existing finds, backups, and joining an invited party stay free. There are no ads or subscription.</p>
             <p>Open More → <strong>Unlock the Full Game</strong> to see the App Store price or choose <strong>Restore Purchase</strong>. Use the Apple Account that owns the purchase, or an eligible Apple Family Sharing account. Family Sharing for purchases is separate from the app’s Family Party. If the product is unavailable, reconnect and try again. TestFlight purchases use Apple’s test environment and do not carry over to the released App Store app.</p>
           </details>
           <details>
@@ -119,7 +149,7 @@
           </details>
           <details>
             <summary>My Family Party is not syncing</summary>
-            <p>Confirm that each participant is signed in to iCloud, has iCloud Drive available, and is using the Family Party invitation sent by the owner. Keep the app open briefly after reconnecting. Offline changes are saved and retried when service returns.</p>
+            <p>Confirm that each participant is signed in to the intended iCloud account and has joined the same Family Party. A scout claim or import may still need host approval. Keep the app open briefly after reconnecting and check its status in Party. Offline changes remain saved and are retried when service returns. Account changes and restored backups may require ownership to reconnect before sharing resumes.</p>
           </details>
           <details>
             <summary>How do scouts play together?</summary>
@@ -131,8 +161,8 @@
             <p>The crew earns collectible plates at 100, 1,000, and 5,000 all-time party points when at least two scouts have contributed positive, confirmed points. Every contributing scout earns a copy; a later contributor becomes eligible after their first positive contribution. These plates celebrate progress and add no extra points. Editing, deleting, or reassigning finds can change eligibility.</p>
           </details>
           <details>
-            <summary>What does Scoring engine 1 mean?</summary>
-            <p>Scoring engine 1 is the first public scoring release. Its number is separate from the app version shown in the App Store. Rules and a find’s score breakdown show the customer scoring version; development revisions do not count as customer releases.</p>
+            <summary>What does Scoring engine <span data-game-fact="scoring.releaseVersion">1</span> mean?</summary>
+            <p>Scoring engine <span data-game-fact="scoring.releaseVersion">1</span> is the first public scoring release. Its number is separate from the app version shown in the App Store. Rules and a find’s score breakdown show the customer scoring version; development revisions do not count as customer releases.</p>
           </details>
           <details>
             <summary>What happens to older pre-release party progress?</summary>
@@ -165,7 +195,7 @@
           </details>
           <details>
             <summary>Can I correct or remove a find?</summary>
-            <p>Open the previous find to edit it. You can also delete a find; deletion removes it from its trip, credited scout profiles, and collections. Totals, challenge progress, highlights, and earned achievement plates are updated from the remaining finds. Consider creating a backup before making a large change.</p>
+            <p>Open the previous find to edit it when your account has permission. You can also delete a find you are allowed to manage; it is removed from its trip, credited scout profiles, and collections as changes synchronize. Totals, challenge progress, highlights, and earned achievement plates update from remaining finds. Previously exported or retained copies are not recalled. Consider creating a backup before making a large change.</p>
           </details>
         </div>
       </section>
@@ -202,7 +232,7 @@
 
       <section class="content-section" aria-labelledby="safety">
         <h2 id="safety">Road safety</h2>
-        <p>Farfetched Finds is a passenger activity. Do not look for plates, type, or interact with the app while driving. Pull over legally and park before using the app if no passenger can log a find.</p>
+        <p>Keep your attention on the road. Use the on-screen controls as a passenger or while safely parked. Siri offers a hands-free logging option, but hands-free use can still distract and is subject to local rules. Do not look for plates, review finds, or correct details on screen while driving.</p>
       </section>
     </main>
 
