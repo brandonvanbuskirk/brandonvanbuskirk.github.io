@@ -17,7 +17,7 @@
     <meta name="twitter:description" content="Help with offline finds, scoring, purchases, iCloud Family Party sync, and backups in Farfetched Finds.">
     <meta name="twitter:image" content="https://brandonvanbuskirk.github.io/assets/farfetched-finds-social-preview.png?v=20260917">
     <title>Support — Farfetched Finds</title>
-    <link rel="stylesheet" href="../../assets/site.css?v=20260917">
+    <link rel="stylesheet" href="../../assets/site.css?v=20261210">
     <link rel="icon" type="image/png" sizes="32x32" href="../../assets/farfetched-finds-favicon.png">
     <link rel="apple-touch-icon" sizes="180x180" href="../../assets/farfetched-finds-apple-touch-icon.png">
   </head>
@@ -41,13 +41,23 @@
         <p class="eyebrow">Support</p>
         <h1>Let’s get you back on the hunt.</h1>
         <p class="lede">Start with the quick fixes below. If the issue continues, send a support request with enough detail to reproduce it.</p>
-        <p class="updated">Updated December 3, 2026 · Scoring engine <span data-game-fact="scoring.releaseVersion">1</span></p>
+        <p class="updated">Updated December 10, 2026 · Scoring engine <span data-game-fact="scoring.releaseVersion">1</span></p>
         <div class="actions">
           <a class="button primary" href="mailto:farfetchedfindssupport@gmail.com?subject=Farfetched%20Finds%20Support">Email support</a>
           <a class="button secondary" href="../privacy/">Privacy Policy</a>
           <a class="button secondary" href="#artwork-rights">Artwork rights</a>
         </div>
       </header>
+
+      <nav class="topic-nav" aria-label="Find help by topic">
+        <a href="#offline-logging">Offline logging</a>
+        <a href="#plate-hands">Plate hands</a>
+        <a href="#aircraft">Aircraft</a>
+        <a href="#weekly">Weekly play</a>
+        <a href="#siri">Siri</a>
+        <a href="#family-play">Family play</a>
+        <a href="#artwork-rights">Artwork rights</a>
+      </nav>
 
       <section class="content-section" aria-labelledby="offline-logging">
         <h2 id="offline-logging">Log offline. Earn points right away.</h2>
@@ -68,10 +78,32 @@
       <section class="content-section" aria-labelledby="quick-help">
         <h2 id="quick-help">Quick help</h2>
         <div class="faq">
-          <details>
+          <details id="aircraft">
+            <summary>How do I log an aircraft?</summary>
+            <p>Choose <strong>Aircraft</strong> at the top of Quick Log, check the location, and select the type you recognize. Choices include propeller planes, jets, airliners, helicopters, hot-air balloons, and more. If you can see a plane but cannot identify it, use <strong>Plane — type unknown</strong>. No plate or vehicle color is required. Quantity supports 1–20 matching sightings.</p>
+            <p>Aircraft earn their own points, adjusted for places where they are easier to see, such as airports, busy airspace, viewing areas, and seasonal events. An unknown plane earns a conservative local award; you can identify it later by editing the find. A message plane normally earns 65 points in covered populated areas, with higher awards in remote locations. Check the preview and score explanation for your location.</p>
+            <p>Every aircraft sighting is eligible, including repeated sightings. Aircraft count toward finds and points and have their own <strong>Collection → Aircraft</strong> section. They do not fill road-vehicle, color, or plate-origin collections. Exact GPS coordinates are discarded; saved scoring inputs let a later identification use the original location context.</p>
+            <p>Update every family device before sharing aircraft finds. Older versions may require an update to read newer shared records or backups; installing an older app over newer aircraft data is unsupported.</p>
+          </details>
+          <details id="weekly">
+            <summary>How do weekly standings and recaps work?</summary>
+            <p>Each party week closes on Monday at midnight in the party’s fixed timezone, shown with the standings. New parties use the creator’s timezone; existing parties use Pacific time. Traveling does not move the weekly boundary.</p>
+            <p>At least two scouts must earn positive points that week for a champion plate to be awarded. The highest score wins; tied leaders each earn a plate. Every qualifying victory has its own dated collectible. Find the latest win in the Glovebox or a scout’s custom plates. Achievement plates do not add points.</p>
+            <p>Turn <strong>Weekly recaps</strong> on or off in notification settings. When permission and fresh game data are available, the app aims to show a recap on Monday at 9 a.m. in your device’s timezone. Delivery is best effort: the app must run or synchronize after the week ends. A late Monday catch-up may arrive; a recap first discovered on Tuesday is skipped. You can always check the standings in the app.</p>
+            <p>Offline finds, edits, deletions, and membership changes can revise the result after synchronization. A notification reflects the data available when it was prepared.</p>
+          </details>
+
+          <details id="plate-hands">
+            <summary>What are plate character awards?</summary>
+            <p>Plate characters are optional. Enter all or part of what you can read in <strong>Quick Log</strong>; letters and digits become illustrated character cards. Spaces and punctuation are ignored. The app keeps leading zeroes and shows the character limit for the selected issuer. You can edit or clear the entry later.</p>
+            <p>Only the highest qualifying hand adds points. Look for matching characters, number or letter sequences, five-card poker straights, mirrors, and repeating patterns. A pair or two pairs adds no hand bonus. Ordinary number and letter sequences do not need to appear together or in order. Poker straights need five ranks: 23456 qualifies; 9TJQ does not; TJQKA is royal.</p>
+            <p>Check the adjacency or ordered-sequence box only when it matches the physical plate you saw. Matching characters must be next to one another for the adjacency award; an ordered sequence must be adjacent and ascend or descend. These confirmations reset when you change the characters, issuer, or vanity selection. Mirrors and repeating patterns always depend on the entered order.</p>
+            <p>Open <strong>What earns points?</strong> beside the field for categories, examples, and current awards. The issuer and optional vanity setting affect the rarity estimate; vanity alone adds no points. Partial entries use a complete plate as the rarity reference. Provisional estimates are labeled. The hand bonus is capped at 3,000 points per vehicle, separately from the design bonus. Entered characters are saved with the find and can appear in backups, Family Party records, and a find you choose to share.</p>
+          </details>
+          <details id="siri">
             <summary>How do I log a find with Siri?</summary>
             <p>First open Farfetched Finds, finish setup, choose the scout to credit, and check the saved city or region at the top of <strong>Quick Log</strong>. Open the updated app once before using its Siri shortcuts. Then try “Siri, log a Texas plate in Farfetched Finds,” “Siri, log a tow truck in Farfetched Finds,” or “Siri, log 5 buses in Farfetched Finds.” The app also provides actions in Apple’s Shortcuts app.</p>
-            <p>Siri saves the find and its points for the current scout without requiring Farfetched Finds to be in the foreground. It uses the saved logging location, not a new GPS fix. That place does not follow your journey, so update it in the app as you travel. Open the updated app once while unlocked. After the first unlock following a restart, logging can work while locked if your Siri settings allow it; iOS may still ask you to unlock. Siri recognition and availability depend on Apple’s services.</p>
+            <p>Siri support is available, but some requests fail before a find is saved, particularly when resolving a plate origin. If a request succeeds, it saves the find and its points for the current scout without requiring Farfetched Finds to be in the foreground. It uses the saved logging location, not a new GPS fix. That place does not follow your journey, so update it in the app as you travel. Open the updated app once while unlocked. After the first unlock following a restart, logging can work while locked if your Siri settings allow it; iOS may still ask you to unlock. Recognition and action resolution can fail; the cause of the known origin-resolution issue is not established. Quick Log remains available when voice logging fails.</p>
             <p>A recognized plate-only or color-only command uses Car if you omit the vehicle. An omitted color uses Gray / Silver. A recognized vehicle or color command without a plate uses the state or region of the saved logging location; there is no separate home-state setting. Siri may ask follow-up questions for required details. A plate command needs a resolved origin, and a vehicle command needs a resolved vehicle before the app can save; it does not guess an unresolved required detail. Use a specific origin name when a name could refer to more than one place.</p>
             <p>Direct group phrases cover two to five matching vehicles. Use the Shortcuts action or Siri’s quantity prompt for other quantities from 1 to 20. They save as one grouped find with combined points. Check the spoken confirmation and review the find later to correct any details Siri misunderstood. If Siri cannot find the app’s action, open Shortcuts, look for Farfetched Finds actions, and supply the fields there. If Siri cannot confirm a save, check Updates before trying again to avoid a duplicate. Use voice commands only when safe and permitted; park before correcting details on screen.</p>
           </details>
@@ -109,9 +141,9 @@
             <p>Motorized trikes and autocycles are included in Motorcycle and use its score. Armored vehicles earn <span data-game-fact="vehicle.armoredVehicle">391</span> vehicle-type points, and oversized loads earn <span data-game-fact="vehicle.oversizedLoad">50</span>. Small enclosed parking-enforcement buggies with three or four wheels earn <span data-game-fact="vehicle.parkingEnforcement">14</span>; full-size parking-patrol vehicles use their ordinary categories. A vehicle carrying or towing a boat, including a roof-carried kayak or canoe, earns <span data-game-fact="vehicle.vehicleWithBoat">10</span> vehicle points. The armored, oversized-load, parking-buggy, and boat-carrying amounts are explicit game awards. Police, fire, ambulance, and parking-buggy awards automatically include the government scoring component without a second bonus. Other vehicles need an identifiable Government / Exempt plate for +<span data-game-fact="plate.government">2</span>.</p>
             <p><strong>Bus</strong> includes city buses, school buses, motorcoaches, and shuttle buses. <strong>Van / minivan</strong> includes passenger and cargo vans; camper vans belong under RV / motorhome. Select Commercial / fleet van for a work van: its color earns the usual color bonus. Box trucks earn <span data-game-fact="vehicle.boxTruck">1</span> vehicle point plus the usual color bonus. Dump trucks, concrete mixers, tow trucks, garbage / recycling trucks, and mobile cranes have their own categories. Garbage / recycling trucks earn <span data-game-fact="vehicle.garbageRecyclingTruck">12</span> vehicle points, calibrated for their visibility while working.</p>
             <p>Mail trucks, package-delivery trucks, bucket trucks, food trucks, and road rollers also have their own categories. Their vehicle bonuses are <span data-game-fact="vehicle.mailTruck">16</span>, <span data-game-fact="vehicle.packageTruck">10</span>, <span data-game-fact="vehicle.bucketTruck">12</span>, <span data-game-fact="vehicle.foodTruck">21</span>, and <span data-game-fact="vehicle.roadRoller">41</span> points respectively. A bucket truck lifts a worker in a basket; a mobile crane lifts loads with a hook. Mail, package, and garbage truck awards use documented fleet estimates and mileage, divided by 1.5 for visibility before rounding. Food trucks retain a fixed game award; bucket trucks and road rollers use documented fleet proxies. Color points add to these vehicle awards. Recognizable news trucks and vans have a separate category worth <span data-game-fact="vehicle.newsTruck">576</span> vehicle points as an explicit game award informed by historical fleet estimates. They do not require a satellite dish, and their color points add to the vehicle award.</p>
-            <p>Pink paint adds <span data-game-fact="color.pink">111</span> points, purple <span data-game-fact="color.purple">6</span>, yellow <span data-game-fact="color.yellow">3</span>, gold <span data-game-fact="color.gold">5</span>, orange <span data-game-fact="color.orange">2</span>, and a custom multicolored finish <span data-game-fact="color.multicoloredRainbow">10</span>. Green, brown, beige, and tan add zero. Color bonuses apply to every vehicle type, including commercial and service vehicles and oversized loads. A pink package truck with a regular local plate earns <span data-game-fact="example.localPlate">0</span> plate + <span data-game-fact="color.pink">111</span> color + <span data-game-fact="vehicle.packageTruck">10</span> vehicle = <span data-game-fact="example.pinkPackageTotal">121</span> points. Identified tribal/member plate programs use provisional population-based fleet estimates and count once; state travel points require a supported registration geography. An unidentified tribal plate receives no guessed program or origin bonus.</p>
+            <p>Pink paint adds <span data-game-fact="color.pink">111</span> points, purple <span data-game-fact="color.purple">6</span>, yellow <span data-game-fact="color.yellow">3</span>, gold <span data-game-fact="color.gold">5</span>, orange <span data-game-fact="color.orange">2</span>, and a custom multicolored finish <span data-game-fact="color.multicoloredRainbow">10</span>. Green, brown, beige, and tan add zero. Color bonuses apply to every road-vehicle type, including commercial and service vehicles and oversized loads. A pink package truck with a regular local plate earns <span data-game-fact="example.localPlate">0</span> plate + <span data-game-fact="color.pink">111</span> color + <span data-game-fact="vehicle.packageTruck">10</span> vehicle = <span data-game-fact="example.pinkPackageTotal">121</span> points. Identified tribal/member plate programs use provisional population-based fleet estimates and count once; state travel points require a supported registration geography. An unidentified tribal plate receives no guessed program or origin bonus.</p>
             <p>A vehicle with no plate earns <span data-game-fact="plate.missing.driving">60</span> points when observed driving or <span data-game-fact="plate.missing.parked">8</span> when parked, plus eligible vehicle and color bonuses. Mail trucks, excavators, loaders/backhoes and road rollers default to No plate and receive no extra missing-plate award. Mail trucks still receive <span data-game-fact="vehicle.mailTruck">16</span> vehicle points plus color points. Choose a plate if one is present. Older finds without a movement observation retain their <span data-game-fact="plate.missing">17</span>-point award (mail trucks remain exempt). No origin or personalized-plate bonus applies. These are game awards, not measured odds or a claim about legality.</p>
-            <p>Each find adds its origin, plate-detail, color, and vehicle-type points without a combination multiplier. Collectible achievement plates do not add numerical points. A zero-point find still counts toward your collection. An explicitly selected city’s state is treated as the spotting region, including near coastlines and state borders. Earlier finds may be updated when a scoring revision is applied on opening, restoring, or synchronizing saved data, using their saved distance and coarse region. Simply reconnecting to the internet does not change a score. Golf carts are no longer a supported vehicle category. Pre-release golf-cart finds are removed when saved data is opened, restored, or synchronized.</p>
+            <p>Each road find adds its origin, plate-detail, character-hand, color, and vehicle-type points without a combination multiplier. Collectible achievement plates do not add numerical points. A zero-point find still counts toward your collection. An explicitly selected city’s state is treated as the spotting region, including near coastlines and state borders. Earlier finds may be updated when a scoring revision is applied on opening, restoring, or synchronizing saved data, using their saved distance and coarse region. Simply reconnecting to the internet does not change a score. Golf carts are no longer a supported vehicle category. Pre-release golf-cart finds are removed when saved data is opened, restored, or synchronized.</p>
           </details>
           <details>
             <summary>Why did my find earn zero points?</summary>
@@ -153,9 +185,10 @@
             <summary>My Family Party is not syncing</summary>
             <p>Confirm that each participant is signed in to the intended iCloud account and has joined the same Family Party. A scout claim or import may still need host approval. Keep the app open briefly after reconnecting and check its status in Party. Offline changes remain saved and are retried when service returns. Account changes and restored backups may require ownership to reconnect before sharing resumes.</p>
           </details>
-          <details>
+          <details id="family-play">
             <summary>How do scouts play together?</summary>
-            <p>Each distinct physical vehicle should be logged once per trip and credited to one scout. That scout keeps the find in their personal collection, and its points add once to the party total. Party shows each scout’s contributions alphabetically with equal prominence, alongside shared collection progress and Crew Challenges.</p>
+            <p>Credit each find to one scout. That scout keeps it in their personal collection, and its points add once to the party total. For road vehicles, follow the honor rule: log the same physical vehicle only once during a trip. Aircraft sightings can be logged repeatedly; each sighting remains eligible for points.</p>
+            <p>Party opens on <strong>This Week</strong>, with scouts ranked by points. Switch to <strong>All Time</strong> or <strong>Road Trip</strong> for the other views. Shared collection progress and cooperative Crew Challenges are separate from the weekly competition.</p>
             <p>Play together on one device, or use an optional private Family Party to synchronize devices. A Family Party invitation connects devices; selecting scouts for a Crew Challenge sets who can contribute to that goal.</p>
           </details>
           <details>
@@ -246,5 +279,6 @@
       </nav>
       <span>© 2026 Brandon Van Buskirk.</span>
     </footer>
+    <script src="../../assets/help.js?v=20261210" defer></script>
   </body>
 </html>

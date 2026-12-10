@@ -18,7 +18,7 @@
     <meta name="twitter:description" content="Ayuda con hallazgos sin conexión, puntuación, compras, sincronización de iCloud y respaldos en Farfetched Finds.">
     <meta name="twitter:image" content="https://brandonvanbuskirk.github.io/assets/farfetched-finds-social-preview-es.png?v=20260930">
     <title>Soporte — Farfetched Finds</title>
-    <link rel="stylesheet" href="../../../assets/site.css?v=20260917">
+    <link rel="stylesheet" href="../../../assets/site.css?v=20261210">
     <link rel="icon" type="image/png" sizes="32x32" href="../../../assets/farfetched-finds-favicon.png">
     <link rel="apple-touch-icon" sizes="180x180" href="../../../assets/farfetched-finds-apple-touch-icon.png">
   </head>
@@ -42,13 +42,23 @@
         <p class="eyebrow">Soporte</p>
         <h1>Volvamos a la cacería.</h1>
         <p class="lede">Comienza con estas soluciones rápidas. Si el problema continúa, envía una solicitud de soporte con suficiente información para reproducirlo.</p>
-        <p class="updated">Actualizado el 3 de diciembre de 2026 · Motor de puntuación <span data-game-fact="scoring.releaseVersion">1</span></p>
+        <p class="updated">Actualizado el 10 de diciembre de 2026 · Motor de puntuación <span data-game-fact="scoring.releaseVersion">1</span></p>
         <div class="actions">
           <a class="button primary" href="mailto:farfetchedfindssupport@gmail.com?subject=Soporte%20de%20Farfetched%20Finds">Enviar correo a soporte</a>
           <a class="button secondary" href="../privacy/">Política de privacidad</a>
           <a class="button secondary" href="#artwork-rights">Derechos de las imágenes</a>
         </div>
       </header>
+
+      <nav class="topic-nav" aria-label="Ayuda por tema">
+        <a href="#offline-logging">Sin conexión</a>
+        <a href="#plate-hands">Caracteres</a>
+        <a href="#aircraft">Aeronaves</a>
+        <a href="#weekly">Juego semanal</a>
+        <a href="#siri">Siri</a>
+        <a href="#family-play">En familia</a>
+        <a href="#artwork-rights">Derechos de arte</a>
+      </nav>
 
       <section class="content-section" aria-labelledby="offline-logging">
         <h2 id="offline-logging">Registra sin conexión. Suma puntos al instante.</h2>
@@ -69,10 +79,32 @@
       <section class="content-section" aria-labelledby="quick-help">
         <h2 id="quick-help">Ayuda rápida</h2>
         <div class="faq">
-          <details>
+          <details id="aircraft">
+            <summary>¿Cómo registro una aeronave?</summary>
+            <p>Elige <strong>Aeronaves</strong> en la parte superior de Registro rápido, revisa la ubicación y selecciona el tipo que reconozcas. Hay aviones de hélice, jets, aviones comerciales, helicópteros, globos aerostáticos y más. Si ves un avión pero no puedes identificarlo, usa <strong>Avión — tipo desconocido</strong>. No se necesita placa ni color. Cantidad permite agrupar de 1 a 20 avistamientos iguales.</p>
+            <p>Las aeronaves tienen puntos propios, ajustados en lugares donde es más fácil verlas, como aeropuertos, zonas de tráfico aéreo, miradores y eventos de temporada. Un avión desconocido recibe un premio local conservador; puedes identificarlo después al editar el hallazgo. Un avión con mensaje normalmente da 65 puntos en zonas pobladas cubiertas, con premios mayores en lugares remotos. Revisa la vista previa y la explicación para tu ubicación.</p>
+            <p>Cada avistamiento puede ganar puntos, incluso los repetidos. Las aeronaves cuentan para los hallazgos y puntos y tienen su sección <strong>Colección → Aeronaves</strong>. No completan las colecciones de vehículos terrestres, colores ni orígenes de placas. Se descartan las coordenadas GPS exactas; los datos de puntuación guardados permiten identificar el avión después con el contexto original.</p>
+            <p>Actualiza todos los dispositivos de la familia antes de compartir aeronaves. Las versiones anteriores pueden exigir una actualización para leer registros o respaldos nuevos; instalar una app anterior sobre datos nuevos de aeronaves no es compatible.</p>
+          </details>
+          <details id="weekly">
+            <summary>¿Cómo funcionan la clasificación y los resúmenes semanales?</summary>
+            <p>La semana del grupo cierra el lunes a medianoche en su zona horaria fija, indicada con la clasificación. Los grupos nuevos usan la zona del creador; los existentes usan la hora del Pacífico. Viajar no cambia el cierre semanal.</p>
+            <p>Al menos dos exploradores deben ganar puntos positivos esa semana para otorgar una placa de campeón. Gana la puntuación más alta; si hay empate, cada líder recibe una placa. Cada victoria válida tiene su propio coleccionable con fecha. Encuentra la última en la Guantera o entre las placas del explorador. Las placas de logro no suman puntos.</p>
+            <p>Activa o desactiva <strong>Resúmenes semanales</strong> en los ajustes de notificaciones. Con permiso y datos actualizados, la app intenta mostrar un resumen el lunes a las 9 a. m. en la zona horaria de tu dispositivo. La entrega no está garantizada: la app debe ejecutarse o sincronizarse después del cierre. Puede llegar más tarde el lunes; si se descubre por primera vez el martes, se omite. Siempre puedes consultar la clasificación en la app.</p>
+            <p>Los hallazgos sin conexión, las ediciones, las eliminaciones y los cambios de integrantes pueden modificar el resultado al sincronizar. La notificación refleja los datos disponibles al prepararla.</p>
+          </details>
+
+          <details id="plate-hands">
+            <summary>¿Qué son los premios por caracteres de placa?</summary>
+            <p>Los caracteres de placa son opcionales. Ingresa toda la secuencia o la parte que puedas leer en <strong>Registro rápido</strong>; las letras y los números se convierten en cartas ilustradas. Se ignoran espacios y signos. Se conservan los ceros iniciales y se muestra el límite de caracteres del emisor elegido. Puedes editar o borrar la entrada después.</p>
+            <p>Solo la combinación válida de mayor valor suma puntos. Busca caracteres iguales, secuencias de números o letras, escaleras de póquer de cinco cartas, espejos y patrones repetidos. Una pareja o dos parejas no suman bono. Las secuencias normales de números o letras no necesitan estar juntas ni en orden. Las escaleras de póquer requieren cinco rangos: 23456 cuenta; 9TJQ no; TJQKA es real.</p>
+            <p>Marca la casilla de adyacencia o de secuencia ordenada solo si coincide con la placa física que viste. Los caracteres iguales deben estar juntos para el premio de adyacencia; una secuencia ordenada debe estar junta y ser ascendente o descendente. Las confirmaciones se reinician si cambias los caracteres, el emisor o la opción de placa personalizada. Los espejos y patrones repetidos siempre dependen del orden ingresado.</p>
+            <p>Abre <strong>¿Qué da puntos?</strong> junto al campo para ver categorías, ejemplos y premios actuales. El emisor y la opción de placa personalizada afectan la estimación de rareza; esa opción por sí sola no suma puntos. Las entradas parciales usan una placa completa como referencia. Las estimaciones provisionales se indican. El bono de combinación tiene un máximo de 3,000 puntos por vehículo, aparte del bono de diseño. Los caracteres se guardan con el hallazgo y pueden aparecer en respaldos, registros del Grupo familiar y un hallazgo que decidas compartir.</p>
+          </details>
+          <details id="siri">
             <summary>¿Cómo registro un hallazgo con Siri?</summary>
             <p>Primero abre Farfetched Finds, termina la configuración, elige al explorador que recibirá el hallazgo y revisa la ciudad o región guardada en la parte superior de <strong>Registro rápido</strong>. Abre una vez la app actualizada para que sus atajos estén disponibles. Puedes pedir a Siri que registre una placa de Texas, una grúa de remolque o cinco autobuses en Farfetched Finds. La app también ofrece acciones en Atajos de Apple.</p>
-            <p>Siri guarda el hallazgo y sus puntos para el explorador actual sin que Farfetched Finds tenga que estar en primer plano. Usa la ubicación guardada para registrar, no una lectura nueva del GPS. Ese lugar no sigue el viaje: actualízalo en la app cuando cambies de zona. Abre una vez la app actualizada con el dispositivo desbloqueado. Después del primer desbloqueo tras reiniciarlo, puedes registrar con la pantalla bloqueada si la configuración de Siri lo permite; iOS aún puede pedirte que lo desbloquees. El reconocimiento y la disponibilidad de Siri dependen de los servicios de Apple.</p>
+            <p>Siri está disponible, pero algunas solicitudes fallan antes de guardar, especialmente al resolver el origen de una placa. Si la solicitud funciona, guarda el hallazgo y sus puntos para el explorador actual sin que Farfetched Finds tenga que estar en primer plano. Usa la ubicación guardada para registrar, no una lectura nueva del GPS. Ese lugar no sigue el viaje: actualízalo en la app cuando cambies de zona. Abre una vez la app actualizada con el dispositivo desbloqueado. Después del primer desbloqueo tras reiniciarlo, puedes registrar con la pantalla bloqueada si la configuración de Siri lo permite; iOS aún puede pedirte que lo desbloquees. El reconocimiento y la resolución de acciones pueden fallar; aún no se conoce la causa del problema con los orígenes. Registro rápido sigue disponible cuando falla el registro por voz.</p>
             <p>Una orden reconocida que solo indica una placa o un color usa Auto si omites el vehículo. El color omitido es Gris / Plateado. Una orden reconocida de vehículo o color sin placa usa el estado o región de la ubicación guardada; no hay un ajuste separado de estado de origen. Siri puede hacer preguntas para completar los datos obligatorios. Una orden de placa necesita un origen resuelto y una de vehículo necesita un tipo resuelto antes de guardar; la app no adivina un dato obligatorio que falta. Usa un nombre de origen específico cuando pueda referirse a varios lugares.</p>
             <p>Las frases directas de grupo cubren de dos a cinco vehículos iguales. Usa la acción de Atajos o la pregunta de cantidad de Siri para otras cantidades de 1 a 20. Se guardan como un solo hallazgo agrupado con puntos combinados. Escucha la confirmación y revisa después el hallazgo para corregir detalles que Siri haya entendido mal. Si Siri no encuentra la acción, abre Atajos, busca las acciones de Farfetched Finds y completa allí los campos. Si Siri no puede confirmar que guardó, revisa Novedades antes de repetir para evitar un duplicado. Usa la voz solo cuando sea seguro y esté permitido; estaciónate antes de corregir detalles en pantalla.</p>
           </details>
@@ -112,7 +144,7 @@
             <p>Los camiones de correo, de paquetería, con canastilla y de comida, y los rodillos compactadores también tienen categorías propias. Sus bonos de vehículo son de <span data-game-fact="vehicle.mailTruck">16</span>, <span data-game-fact="vehicle.packageTruck">10</span>, <span data-game-fact="vehicle.bucketTruck">12</span>, <span data-game-fact="vehicle.foodTruck">21</span> y <span data-game-fact="vehicle.roadRoller">41</span> puntos, respectivamente. Un camión con canastilla eleva a una persona en una cesta; una grúa móvil levanta cargas con un gancho. Los premios de los camiones de correo, paquetería y basura usan estimaciones documentadas de flota y kilometraje, divididas entre 1.5 por visibilidad antes de redondear. Los camiones de comida mantienen un premio fijo del juego; los camiones con canastilla y los rodillos compactadores usan datos documentados de flotas como aproximaciones. Los puntos de color se suman a estos premios de vehículo. Los camiones y las vans identificables de noticias tienen una categoría propia que otorga <span data-game-fact="vehicle.newsTruck">576</span> puntos por vehículo, un premio explícito del juego basado en estimaciones históricas de flotas. No requieren antena parabólica y sus puntos de color se suman al premio de vehículo.</p>
             <p>La pintura rosa añade <span data-game-fact="color.pink">111</span> puntos; morada, <span data-game-fact="color.purple">6</span>; amarilla, <span data-game-fact="color.yellow">3</span>; dorada, <span data-game-fact="color.gold">5</span>; naranja, <span data-game-fact="color.orange">2</span>; y un acabado multicolor personalizado, <span data-game-fact="color.multicoloredRainbow">10</span>. Verde, marrón, beige y tostado añaden cero. Los bonos de color se aplican a todos los tipos de vehículo, incluidos los vehículos comerciales y de servicio y las cargas sobredimensionadas. Un camión de paquetería rosa con una placa local común obtiene <span data-game-fact="example.localPlate">0</span> de placa + <span data-game-fact="color.pink">111</span> de color + <span data-game-fact="vehicle.packageTruck">10</span> de vehículo = <span data-game-fact="example.pinkPackageTotal">121</span> puntos. Los programas de placas tribales o de miembros identificados usan estimaciones provisionales de flota basadas en población y cuentan una sola vez; los puntos de viaje requieren una región de registro respaldada. Una placa tribal sin identificar no recibe bonos supuestos de programa ni de origen.</p>
             <p>Un vehículo sin placa obtiene <span data-game-fact="plate.missing.driving">60</span> puntos si se observa circulando o <span data-game-fact="plate.missing.parked">8</span> si está estacionado, más las bonificaciones por vehículo y color. Los camiones de correo, excavadoras, cargadoras/retroexcavadoras y apisonadoras seleccionan Sin placa de forma predeterminada y no reciben bonificación adicional por ausencia de placa. Los camiones de correo conservan sus <span data-game-fact="vehicle.mailTruck">16</span> puntos de vehículo más el color. Selecciona una placa si hay una. Los hallazgos anteriores sin observación de movimiento conservan su bonificación de <span data-game-fact="plate.missing">17</span> puntos (los camiones de correo siguen exentos). No se aplica bonificación por origen ni por placa personalizada. Son premios del juego, no probabilidades medidas ni afirmaciones sobre legalidad.</p>
-            <p>Cada hallazgo suma los puntos por origen, detalles de placa, color y tipo de vehículo, sin multiplicador por combinación. Las placas de logro coleccionables no añaden puntos numéricos. Un hallazgo de cero puntos sigue contando para tu colección. El estado de una ciudad elegida explícitamente se usa como región del hallazgo, incluso cerca de costas y límites estatales. Los hallazgos anteriores pueden actualizarse cuando se aplica una revisión de puntuación al abrir, restaurar o sincronizar los datos guardados, usando su distancia y región general guardadas. Reconectarse a internet por sí solo no cambia la puntuación. Los carritos de golf ya no son una categoría disponible. Sus hallazgos de versiones de prueba se eliminan al abrir, restaurar o sincronizar los datos guardados.</p>
+            <p>Cada hallazgo terrestre suma los puntos por origen, detalles de placa, jugadas con caracteres, color y tipo de vehículo, sin multiplicador por combinación. Las placas de logro coleccionables no añaden puntos numéricos. Un hallazgo de cero puntos sigue contando para tu colección. El estado de una ciudad elegida explícitamente se usa como región del hallazgo, incluso cerca de costas y límites estatales. Los hallazgos anteriores pueden actualizarse cuando se aplica una revisión de puntuación al abrir, restaurar o sincronizar los datos guardados, usando su distancia y región general guardadas. Reconectarse a internet por sí solo no cambia la puntuación. Los carritos de golf ya no son una categoría disponible. Sus hallazgos de versiones de prueba se eliminan al abrir, restaurar o sincronizar los datos guardados.</p>
           </details>
           <details>
             <summary>Mi grupo familiar no se sincroniza</summary>
@@ -154,9 +186,10 @@
             <p>Todos colaboran en una sola meta, sin cronómetro ni ganador. Solo cuentan los hallazgos nuevos de los exploradores seleccionados. En una lista, un hallazgo contribuye cuando completa un objetivo pendiente; puede completar a la vez su color y su tipo de vehículo. Todos los hallazgos conservan sus puntos habituales y su progreso de colección, aunque no hagan avanzar el reto.</p>
             <p>Un reto iniciado durante un viaje pertenece a ese viaje y se detiene al terminarlo; continuar ese viaje reanuda un reto inconcluso. Un reto iniciado fuera de un viaje continúa entre viajes. El creador puede terminarlo antes de tiempo. Usa <strong>Volver a empezar</strong> en un reto completado o terminado para revisar uno nuevo con progreso desde cero. Las ediciones, eliminaciones y sincronizaciones tardías de hallazgos sin conexión pueden cambiar el resultado compartido.</p>
           </details>
-          <details>
+          <details id="family-play">
             <summary>¿Cómo juegan juntos los exploradores?</summary>
-            <p>Cada vehículo físico distinto debe registrarse una vez por viaje y acreditarse a un solo explorador. Ese explorador conserva el hallazgo en su colección personal y sus puntos se suman una vez al total del grupo. Equipo muestra las contribuciones de cada explorador en orden alfabético y con la misma importancia, junto al progreso compartido de la colección y los Retos en equipo.</p>
+            <p>Acredita cada hallazgo a un solo explorador. Lo conserva en su colección personal y sus puntos se suman una vez al total del grupo. Para vehículos terrestres, sigue la regla de honor: registra el mismo vehículo físico solo una vez durante un viaje. Los avistamientos de aeronaves pueden repetirse; cada uno puede ganar puntos.</p>
+            <p>Equipo abre en <strong>Esta semana</strong>, con los exploradores ordenados por puntos. Cambia a <strong>Histórico</strong> o <strong>Viaje</strong> para las otras vistas. El progreso compartido y los Retos en equipo cooperativos son independientes de la competencia semanal.</p>
             <p>Pueden jugar juntos en un dispositivo o usar un Grupo familiar privado opcional para sincronizar dispositivos. La invitación al Grupo familiar conecta dispositivos; elegir exploradores para un Reto en equipo define quién puede contribuir a esa meta.</p>
           </details>
           <details>
@@ -213,7 +246,7 @@
           <li>Una captura de pantalla si explica el problema y no contiene información privada.</li>
         </ul>
         <div class="callout warning">
-          <strong>Protege la privacidad de tu familia.</strong> No adjuntes archivos de respaldo ni incluyas nombres de exploradores, fotos de perfil, ubicaciones exactas, enlaces de invitación de iCloud u otra información personal, salvo que sea necesario para resolver el problema.
+          <strong>Protege la privacidad de tu familia.</strong> No adjuntes archivos de respaldo ni incluyas nombres de exploradores, ubicaciones exactas, enlaces de invitación de iCloud u otra información personal, salvo que sea necesario para resolver el problema.
         </div>
       </section>
 
@@ -247,5 +280,6 @@
       </nav>
       <span>© 2026 Brandon Van Buskirk.</span>
     </footer>
+    <script src="../../../assets/help.js?v=20261210" defer></script>
   </body>
 </html>
