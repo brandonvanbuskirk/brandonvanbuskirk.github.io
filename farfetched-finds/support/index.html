@@ -40,8 +40,8 @@
       <header class="page-intro">
         <p class="eyebrow">Support</p>
         <h1>Let’s get you back on the hunt.</h1>
-        <p class="lede">Start with the quick fixes below. If the issue continues, send a support request with enough detail to reproduce it.</p>
-        <p class="updated">Updated December 10, 2026 · Scoring engine <span data-game-fact="scoring.releaseVersion">1</span></p>
+        <p class="lede">Choose a topic or open a question below.</p>
+        <p class="updated">Updated December 12, 2026</p>
         <div class="actions">
           <a class="button primary" href="mailto:farfetchedfindssupport@gmail.com?subject=Farfetched%20Finds%20Support">Email support</a>
           <a class="button secondary" href="../privacy/">Privacy Policy</a>
@@ -51,223 +51,148 @@
 
       <nav class="topic-nav" aria-label="Find help by topic">
         <a href="#offline-logging">Offline logging</a>
+        <a href="#points">Scoring</a>
         <a href="#plate-hands">Plate hands</a>
         <a href="#aircraft">Aircraft</a>
-        <a href="#weekly">Weekly play</a>
         <a href="#siri">Siri</a>
-        <a href="#family-play">Family play</a>
-        <a href="#artwork-rights">Artwork rights</a>
+        <a href="#family-play">Family Party</a>
+        <a href="#sync">Missing finds</a>
+        <a href="#weekly">Weekly play</a>
+        <a href="#purchase">Purchases</a>
+        <a href="#backups">Backups</a>
       </nav>
 
-      <section class="content-section" aria-labelledby="offline-logging">
-        <h2 id="offline-logging">Log offline. Earn points right away.</h2>
-        <div class="callout">
-          <strong>Your points do not wait for a connection.</strong> iPhones and iPads, including Wi-Fi-only iPads, can save finds and score them on the device. Internet is needed to share those changes with another device and upload an iCloud backup.
-        </div>
-        <p>Quick Log can reuse the city or region saved on this device, or you can choose a location from the offline catalog. The saved place stays available after restarting the app and during a trip. Check it as you travel: a saved city does not follow the car.</p>
-        <ol>
-          <li><strong>Before leaving:</strong> update every participating device and join the same Family Party from Party to share crew progress.</li>
-          <li><strong>While logging:</strong> check the visible location and use <strong>Change</strong> as you travel. If no location is saved, select one before logging. City/region scoring uses an approximate center.</li>
-          <li><strong>Points add immediately:</strong> the credited scout’s totals and the shared party total on this device include the find right away. Other devices catch up after synchronization.</li>
-          <li><strong>When internet returns:</strong> keep the app open briefly or reopen it. A find waiting for Family Party delivery has already earned its points. Its delivery message clears after a successful upload; reconnecting does not rescore it from your new location or award it twice.</li>
-        </ol>
-        <p>You can play locally without joining a Family Party. Automatic GPS can supply a location when available; City / Region is the manual option when GPS is unavailable or you prefer to choose a place. Keep the location shown in Quick Log accurate before saving.</p>
-        <p>The parent-location recorder has been removed. Older finds saved without a location offer a city-selection action on the find. Party also offers <strong>Add Missing Locations</strong> for selected older finds. Choose where those finds were actually spotted to add their points.</p>
-      </section>
-
       <section class="content-section" aria-labelledby="quick-help">
-        <h2 id="quick-help">Quick help</h2>
+        <h2 id="quick-help">Logging a find</h2>
         <div class="faq">
+          <details id="offline-logging">
+            <summary>Can I play without a signal?</summary>
+            <p>Check the place shown in <strong>Quick Log</strong>. Tap <strong>Change</strong> and pick a city or region if needed. Your saved city stays the same as you travel, so update it along the way. For GPS help, see <a href="#gps">location settings</a>.</p>
+            <p>Finds save and score immediately, even on a Wi-Fi-only iPad. A pending upload means your device is still waiting to confirm delivery. Reopen the app when you reconnect. No need to log it again.</p>
+          </details>
+          <details id="gps">
+            <summary>What if GPS can’t find me?</summary>
+            <p>Choose <strong>City / Region</strong> to log without GPS. To try Automatic GPS again, allow location access while using Farfetched Finds in iOS Settings and try outdoors. The app saves a city or region and discards exact coordinates.</p>
+            <p>For older finds without a location, open the find or use <strong>Party → Add Missing Locations</strong>. Choose where you saw it.</p>
+          </details>
+          <details id="designs">
+            <summary>What if I don’t recognize the plate design?</summary>
+            <p>Select the state, province, territory, or country. That’s enough to save. To identify a design, tap <strong>Browse designs</strong> and search by name, category, decade, or topic. Some entries list several related designs. You can add the design later.</p>
+          </details>
+          <details id="quantity">
+            <summary>Can I log several vehicles at once?</summary>
+            <p>In Quick Log, choose <strong>Options → Quantity</strong> for up to 20 matching vehicles. You’ll see one find in Updates with the combined points. If the origin, type, color, or other details differ, log them separately. Count the same road vehicle only once per trip.</p>
+          </details>
           <details id="aircraft">
             <summary>How do I log an aircraft?</summary>
-            <p>Choose <strong>Aircraft</strong> at the top of Quick Log, check the location, and select the type you recognize. Choices include propeller planes, jets, airliners, helicopters, hot-air balloons, and more. If you can see a plane but cannot identify it, use <strong>Plane — type unknown</strong>. No plate or vehicle color is required. Quantity supports 1–20 matching sightings.</p>
-            <p>Aircraft earn their own points, adjusted for places where they are easier to see, such as airports, busy airspace, viewing areas, and seasonal events. An unknown plane earns a conservative local award; you can identify it later by editing the find. A message plane normally earns 65 points in covered populated areas, with higher awards in remote locations. Check the preview and score explanation for your location.</p>
-            <p>Every aircraft sighting is eligible, including repeated sightings. Aircraft count toward finds and points and have their own <strong>Collection → Aircraft</strong> section. They do not fill road-vehicle, color, or plate-origin collections. Exact GPS coordinates are discarded; saved scoring inputs let a later identification use the original location context.</p>
-            <p>Update every family device before sharing aircraft finds. Older versions may require an update to read newer shared records or backups; installing an older app over newer aircraft data is unsupported.</p>
-          </details>
-          <details id="weekly">
-            <summary>How do weekly standings and recaps work?</summary>
-            <p>Each party week closes on Monday at midnight in the party’s fixed timezone, shown with the standings. New parties use the creator’s timezone; existing parties use Pacific time. Traveling does not move the weekly boundary.</p>
-            <p>At least two scouts must earn positive points that week for a champion plate to be awarded. The highest score wins; tied leaders each earn a plate. Every qualifying victory has its own dated collectible. Find the latest win in the Glovebox or a scout’s custom plates. Achievement plates do not add points.</p>
-            <p>Turn <strong>Weekly recaps</strong> on or off in notification settings. When permission and fresh game data are available, the app aims to show a recap on Monday at 9 a.m. in your device’s timezone. Delivery is best effort: the app must run or synchronize after the week ends. A late Monday catch-up may arrive; a recap first discovered on Tuesday is skipped. You can always check the standings in the app.</p>
-            <p>Offline finds, edits, deletions, and membership changes can revise the result after synchronization. A notification reflects the data available when it was prepared.</p>
-          </details>
-
-          <details id="plate-hands">
-            <summary>What are plate character awards?</summary>
-            <p>Plate characters are optional. Enter all or part of what you can read in <strong>Quick Log</strong>; letters and digits become illustrated character cards. Spaces and punctuation are ignored. The app keeps leading zeroes and shows the character limit for the selected issuer. You can edit or clear the entry later.</p>
-            <p>Only the highest qualifying hand adds points. Look for matching characters, number or letter sequences, five-card poker straights, mirrors, and repeating patterns. A pair or two pairs adds no hand bonus. Ordinary number and letter sequences do not need to appear together or in order. Poker straights need five ranks: 23456 qualifies; 9TJQ does not; TJQKA is royal.</p>
-            <p>Check the adjacency or ordered-sequence box only when it matches the physical plate you saw. Matching characters must be next to one another for the adjacency award; an ordered sequence must be adjacent and ascend or descend. These confirmations reset when you change the characters, issuer, or vanity selection. Mirrors and repeating patterns always depend on the entered order.</p>
-            <p>Open <strong>What earns points?</strong> beside the field for categories, examples, and current awards. The issuer and optional vanity setting affect the rarity estimate; vanity alone adds no points. Partial entries use a complete plate as the rarity reference. Provisional estimates are labeled. The hand bonus is capped at 3,000 points per vehicle, separately from the design bonus. Entered characters are saved with the find and can appear in backups, Family Party records, and a find you choose to share.</p>
+            <p>Choose <strong>Aircraft</strong> in Quick Log, check the location, and select a type. Unsure? Pick <strong>Plane — type unknown</strong> and edit it later. Each sighting can earn points, even if you’ve seen that aircraft before. Look under <strong>Collection → Aircraft</strong> for your finds.</p>
           </details>
           <details id="siri">
-            <summary>How do I log a find with Siri?</summary>
-            <p>First open Farfetched Finds, finish setup, choose the scout to credit, and check the saved city or region at the top of <strong>Quick Log</strong>. Open the updated app once before using its Siri shortcuts. Then try “Siri, log a Texas plate in Farfetched Finds,” “Siri, log a tow truck in Farfetched Finds,” or “Siri, log 5 buses in Farfetched Finds.” The app also provides actions in Apple’s Shortcuts app.</p>
-            <p>Siri support is available, but some requests fail before a find is saved, particularly when resolving a plate origin. If a request succeeds, it saves the find and its points for the current scout without requiring Farfetched Finds to be in the foreground. It uses the saved logging location, not a new GPS fix. That place does not follow your journey, so update it in the app as you travel. Open the updated app once while unlocked. After the first unlock following a restart, logging can work while locked if your Siri settings allow it; iOS may still ask you to unlock. Recognition and action resolution can fail; the cause of the known origin-resolution issue is not established. Quick Log remains available when voice logging fails.</p>
-            <p>A recognized plate-only or color-only command uses Car if you omit the vehicle. An omitted color uses Gray / Silver. A recognized vehicle or color command without a plate uses the state or region of the saved logging location; there is no separate home-state setting. Siri may ask follow-up questions for required details. A plate command needs a resolved origin, and a vehicle command needs a resolved vehicle before the app can save; it does not guess an unresolved required detail. Use a specific origin name when a name could refer to more than one place.</p>
-            <p>Direct group phrases cover two to five matching vehicles. Use the Shortcuts action or Siri’s quantity prompt for other quantities from 1 to 20. They save as one grouped find with combined points. Check the spoken confirmation and review the find later to correct any details Siri misunderstood. If Siri cannot find the app’s action, open Shortcuts, look for Farfetched Finds actions, and supply the fields there. If Siri cannot confirm a save, check Updates before trying again to avoid a duplicate. Use voice commands only when safe and permitted; park before correcting details on screen.</p>
+            <summary>What if Siri doesn’t save my find?</summary>
+            <p><strong>Check Updates before retrying</strong> to avoid duplicates. Siri sometimes fails to identify a plate’s origin. Use Quick Log if that happens, or choose a Farfetched Finds action in Apple’s Shortcuts app.</p>
+            <p>Open the app once after updating, finish setup, and check your scout and saved location. Siri uses that place for road finds without refreshing GPS. Try “Siri, log a tow truck in Farfetched Finds.” Omitted details can default to Car, Gray / Silver, or the region of your saved location. Check the result afterward.</p>
           </details>
-          <details>
-            <summary>Can I log several matching vehicles at once?</summary>
-            <p>In Quick Log, open <strong>Options</strong> and set <strong>Quantity</strong> from 1 to 20. Use this for vehicles with the same plate origin, vehicle type, color, and other selected details. The app saves one find and one Updates card, multiplying the per-vehicle points by the quantity. You can edit the grouped find later. Use separate finds when the details differ.</p>
-            <p>Construction choices include <strong>Excavator</strong> and <strong>Loader / backhoe</strong>. Loader / backhoe includes skid-steer loaders, backhoes, and wheel loaders.</p>
-          </details>
-          <details>
-            <summary>Where are older and alternate plate designs?</summary>
-            <p>Select the plate’s state, province, territory, or country, then use <strong>Browse designs</strong> in the plate section. Explore designs by category, decade, or topic, or search by name. Some entries represent a group of related designs; their descriptions name the included variants. Select a design only when you recognize it; the general origin is enough to save a find. The catalog includes plates from around the world, but does not contain every historical or specialty design.</p>
-          </details>
-          <details>
-            <summary>Who owns a scout, and what happens when I join a Family Party?</summary>
-            <p>Your account owns your claimed scout. Selecting a different scout to credit a find does not change your identity. Only a claimed scout’s owner can change its name, avatar, and featured finds; group members can manage unclaimed scouts. Find editing follows its logger, credited scout, and sharing permissions. Hosting a group does not automatically grant control of another person’s imported history.</p>
-            <p>Join with your own scout or request an unclaimed scout already in the group. Claiming a group scout requires host approval and confirmation of the permanent history merge. Your personal history and that scout’s group history become one collection, including finds logged while the request was pending. Leaving later does not undo that merge. The same saved find is counted once when histories overlap.</p>
-            <p>Bringing your own scout shares its history with the group. Other local, unclaimed scouts are imported only when selected and approved by the host. Unselected collections stay private. A group supports up to 20 active scouts; retained history from departed members does not use an active place.</p>
-          </details>
-          <details>
-            <summary>What happens when I leave a group or change iCloud accounts?</summary>
-            <p>The host can remove a member in <strong>Party → Manage Group</strong>. Leaving or removal preserves personal finds and the history already shared with the group. Eligible unclaimed scouts associated with the departing member follow them automatically. A removed member needs a fresh invitation to rejoin; an old invitation does not restore access.</p>
-            <p>Leaving preserves a personal collection after the app retrieves available shared changes and sends queued changes. History retained from the group can be read-only while you are away. Rejoining reconnects your owned scout and its history without adding a second copy of the same find. A host ends the group instead of transferring it; another person can create a new one.</p>
-            <p>Removing access does not recall copies already shared, downloaded, backed up, or exported. Devices apply membership changes as they reconnect. A departed member is not guaranteed changes uploaded after departure. When iCloud accounts change, the app pauses the previous account’s sharing work; reconnect the correct account before continuing. Restoring an older backup does not bypass current ownership or group permissions.</p>
-          </details>
+        </div>
+      </section>
 
-          <details>
-            <summary>GPS is not finding my location</summary>
-            <p>Make sure Location Services is enabled for Farfetched Finds in iOS Settings and that the app is allowed to use location while open. Try again outdoors or near a window. You can always choose City / Region and log the find manually without GPS.</p>
+      <section class="content-section" aria-labelledby="points">
+        <h2 id="points">Points and collections</h2>
+        <div class="faq">
+          <details id="zero-points">
+            <summary>Why did I earn zero points?</summary>
+            <p><strong>Your find still counts toward your collection.</strong> A regular plate spotted in its home state or region can earn zero points. A new color, vehicle type, or plate can fill a gap in your collection or help complete a challenge.</p>
           </details>
-          <details>
-            <summary>How is a find scored?</summary>
-            <p>Scoring engine <span data-game-fact="scoring.releaseVersion">1</span> runs entirely on the device. It weighs distance from the plate’s home boundary, registered-vehicle supply, nearby regional connections, isolation, and border or water travel barriers. Small-fleet and regional-density adjustments have no upper cap. A foreign plate’s geographic score is doubled once relative to the logging country. Cargo-shipping rarity uses fleet size and estimated sea, inland, and handling costs for a representative vehicle. Its response is 1 + (transport cost / $2,000)²; $2,000 is an assumed net sell-and-replace cost. Published directional prices replace estimates where available. The Honolulu–Oakland terminal reference is about 240 plate points; onward inland travel can add more. Road travel and ordinary vehicle ferries do not receive cargo-shipping points.</p>
-            <p>Identified plate designs use estimates of how much of the issuing region’s fleet carries that design. Away from home, the bonus can also reflect how common that origin is in the spotting region. Stronger local evidence takes priority; broader modeled estimates receive a more conservative adjustment. The fleet-based design bonus is capped at <span data-game-fact="design.maximumPoints">3000</span> points per vehicle. This is not a cap on the whole find: origin, vehicle, and color points are added separately. Unknown designs receive no guessed design bonus; generic plate categories keep their stated game awards. These are game estimates, not measured odds of seeing a vehicle.</p>
-            <p>Eligible rare colors and unusual vehicle types can add whole-point bonuses. Attribute rarity uses the plate’s origin, with national proxies where regional data is unavailable. Attributes estimated at <span data-game-fact="rarity.thresholdPercent">2.5</span>% or more of the origin fleet earn no rarity bonus. Below that, their rarity curve adjusts for road exposure and noticeability, with no general upper cap or guaranteed minimum award. Vanity adds zero points. General accessibility plates earn design points only outside their issuing state. Rarer restricted programs, such as Disabled Veteran, can also earn points in state. California-origin logging trucks earn <span data-game-fact="vehicle.loggingTruck">44</span> vehicle-type points wherever they are found.</p>
-            <p>Motorized trikes and autocycles are included in Motorcycle and use its score. Armored vehicles earn <span data-game-fact="vehicle.armoredVehicle">391</span> vehicle-type points, and oversized loads earn <span data-game-fact="vehicle.oversizedLoad">50</span>. Small enclosed parking-enforcement buggies with three or four wheels earn <span data-game-fact="vehicle.parkingEnforcement">14</span>; full-size parking-patrol vehicles use their ordinary categories. A vehicle carrying or towing a boat, including a roof-carried kayak or canoe, earns <span data-game-fact="vehicle.vehicleWithBoat">10</span> vehicle points. The armored, oversized-load, parking-buggy, and boat-carrying amounts are explicit game awards. Police, fire, ambulance, and parking-buggy awards automatically include the government scoring component without a second bonus. Other vehicles need an identifiable Government / Exempt plate for +<span data-game-fact="plate.government">2</span>.</p>
-            <p><strong>Bus</strong> includes city buses, school buses, motorcoaches, and shuttle buses. <strong>Van / minivan</strong> includes passenger and cargo vans; camper vans belong under RV / motorhome. Select Commercial / fleet van for a work van: its color earns the usual color bonus. Box trucks earn <span data-game-fact="vehicle.boxTruck">1</span> vehicle point plus the usual color bonus. Dump trucks, concrete mixers, tow trucks, garbage / recycling trucks, and mobile cranes have their own categories. Garbage / recycling trucks earn <span data-game-fact="vehicle.garbageRecyclingTruck">12</span> vehicle points, calibrated for their visibility while working.</p>
-            <p>Mail trucks, package-delivery trucks, bucket trucks, food trucks, and road rollers also have their own categories. Their vehicle bonuses are <span data-game-fact="vehicle.mailTruck">16</span>, <span data-game-fact="vehicle.packageTruck">10</span>, <span data-game-fact="vehicle.bucketTruck">12</span>, <span data-game-fact="vehicle.foodTruck">21</span>, and <span data-game-fact="vehicle.roadRoller">41</span> points respectively. A bucket truck lifts a worker in a basket; a mobile crane lifts loads with a hook. Mail, package, and garbage truck awards use documented fleet estimates and mileage, divided by 1.5 for visibility before rounding. Food trucks retain a fixed game award; bucket trucks and road rollers use documented fleet proxies. Color points add to these vehicle awards. Recognizable news trucks and vans have a separate category worth <span data-game-fact="vehicle.newsTruck">576</span> vehicle points as an explicit game award informed by historical fleet estimates. They do not require a satellite dish, and their color points add to the vehicle award.</p>
-            <p>Pink paint adds <span data-game-fact="color.pink">111</span> points, purple <span data-game-fact="color.purple">6</span>, yellow <span data-game-fact="color.yellow">3</span>, gold <span data-game-fact="color.gold">5</span>, orange <span data-game-fact="color.orange">2</span>, and a custom multicolored finish <span data-game-fact="color.multicoloredRainbow">10</span>. Green, brown, beige, and tan add zero. Color bonuses apply to every road-vehicle type, including commercial and service vehicles and oversized loads. A pink package truck with a regular local plate earns <span data-game-fact="example.localPlate">0</span> plate + <span data-game-fact="color.pink">111</span> color + <span data-game-fact="vehicle.packageTruck">10</span> vehicle = <span data-game-fact="example.pinkPackageTotal">121</span> points. Identified tribal/member plate programs use provisional population-based fleet estimates and count once; state travel points require a supported registration geography. An unidentified tribal plate receives no guessed program or origin bonus.</p>
-            <p>A vehicle with no plate earns <span data-game-fact="plate.missing.driving">60</span> points when observed driving or <span data-game-fact="plate.missing.parked">8</span> when parked, plus eligible vehicle and color bonuses. Mail trucks, excavators, loaders/backhoes and road rollers default to No plate and receive no extra missing-plate award. Mail trucks still receive <span data-game-fact="vehicle.mailTruck">16</span> vehicle points plus color points. Choose a plate if one is present. Older finds without a movement observation retain their <span data-game-fact="plate.missing">17</span>-point award (mail trucks remain exempt). No origin or personalized-plate bonus applies. These are game awards, not measured odds or a claim about legality.</p>
-            <p>Each road find adds its origin, plate-detail, character-hand, color, and vehicle-type points without a combination multiplier. Collectible achievement plates do not add numerical points. A zero-point find still counts toward your collection. An explicitly selected city’s state is treated as the spotting region, including near coastlines and state borders. Earlier finds may be updated when a scoring revision is applied on opening, restoring, or synchronizing saved data, using their saved distance and coarse region. Simply reconnecting to the internet does not change a score. Golf carts are no longer a supported vehicle category. Pre-release golf-cart finds are removed when saved data is opened, restored, or synchronized.</p>
+          <details id="scoring">
+            <summary>How can I see what earned points?</summary>
+            <p>Check the preview in Quick Log or open a saved find for its breakdown. A plate far from home, an unusual design, a rare vehicle or color, and a winning plate hand can all contribute. Aircraft points depend on what you spotted and where. Achievement plates are keepsakes and don’t add points.</p>
           </details>
-          <details>
-            <summary>Why did my find earn zero points?</summary>
-            <p>A regular plate spotted in its home state or region can earn zero points when no bonus details apply. The find is still saved and counts toward your collection. A new plate, color, or vehicle type can add collection progress, and eligible finds can advance a challenge.</p>
+          <details id="plate-hands">
+            <summary>How do plate hands work?</summary>
+            <p>Enter as much of a plate as you want in Quick Log, or leave it blank. Letters and numbers become cards. Only the best qualifying hand scores. Confirm matching or ordered characters only if you saw them together in that arrangement. Tap <strong>What earns points?</strong> for examples.</p>
+            <p>Characters are saved with the find and can appear in backups, your Family Party, and shared images. Edit the find to clear them.</p>
           </details>
-          <details>
-            <summary>How do I log an oversized load?</summary>
-            <p>Choose <strong>Oversized load</strong> as the vehicle type. It is one discovery worth 50 vehicle-type points, including house or mobile-home transports. You do not need to identify the vehicle carrying it. Origin, plate details, and color can still add points; a second carrier-type award does not apply.</p>
+          <details id="edit">
+            <summary>How do I correct or delete a find?</summary>
+            <p>Open the find in Updates. If you have permission, edit the details or delete it. Scores, collections, and challenges update as changes sync. Some shared history is read-only. To change a featured find, tap a display plate on your scout’s profile.</p>
           </details>
-          <details>
-            <summary>Why does a custom plate stay in Quick Log?</summary>
-            <p>Quick Log keeps the most recently earned achievement plate until another event earns a new one, including across trips and app restarts. Tap the plate to see what earned it. Editing or deleting the supporting find can remove that award and reveal an earlier earned plate; if none remain, the display returns to PL8HUNT.</p>
-          </details>
-          <details>
-            <summary>What earns a rare plate-design collectible?</summary>
-            <p>An identified legacy or specialty design can earn <strong>RAREPL8</strong> when its estimated active share in its issuing region is above 0.1% and no more than 1%, or <strong>GRAIL</strong> at 0.1% or less. These are separate tiers, so the same find does not earn both. The selected issuer must match the supported design. Unknown designs and generic plate categories do not qualify. Each collectible is earned once per scout, independently of total find points, and adds no numerical bonus.</p>
-          </details>
-          <details>
-            <summary>How do I change the five plates on a scout’s profile?</summary>
-            <p>Open the scout’s profile and tap any of the five display plates to choose a find credited to that scout. You can feature the same find in more than one position. A new display starts with the scout’s first find in all five positions; existing choices are kept. These display choices do not add points.</p>
-          </details>
-          <details>
-            <summary>What appears in the Active Trip highlight?</summary>
-            <p>The highlight follows the latest trip find. If that find completes a collection or beats the trip’s previous best score, it can feature that achievement. Otherwise it shows Latest Find. The first scored find sets the starting record; tying an existing best does not set a new one.</p>
-          </details>
-          <details>
-            <summary>What does Full Game unlock, and how do I restore it?</summary>
-            <p>The free road test includes <span data-game-fact="access.freeFindLimit">20</span> saved finds per logging account and one trip. A find you log uses your allowance, even when credited to another scout. Finds received from other members do not use your allowance. Editing, deleting, changing groups, or restoring an older backup does not reset used finds. A grouped quantity saved as one find uses one allowance entry. Full Game is a one-time purchase for unlimited finds and trips and Family Party hosting. Collections, profiles, viewing and editing existing finds, backups, and joining an invited party stay free. There are no ads or subscription.</p>
-            <p>Open More → <strong>Unlock the Full Game</strong> to see the App Store price or choose <strong>Restore Purchase</strong>. Use the Apple Account that owns the purchase, or an eligible Apple Family Sharing account. Family Sharing for purchases is separate from the app’s Family Party. If the product is unavailable, reconnect and try again. TestFlight purchases use Apple’s test environment and do not carry over to the released App Store app.</p>
-          </details>
-          <details>
-            <summary>How do I create a challenge?</summary>
-            <p>Open Party → <strong>Crew Challenges</strong> → <strong>Create</strong>. Choose at least two scouts, select a preset or a custom checklist of 5–10 colors and vehicle types, then review and start it. The creator starts the challenge for the selected crew immediately; no separate challenge invitation is needed. The goal and participants are fixed once started.</p>
-            <p><strong>Crew Rally</strong> has a shared goal of five finds per selected scout: three scouts means 15 finds altogether. Any scout can contribute any number; there is no individual quota. <strong>Color hunt</strong> covers all 13 named colors, <strong>Common vehicle hunt</strong> covers nine vehicle types, and custom challenges use your selected targets.</p>
-            <p>Everyone works toward one shared goal, with no timer or winner. Only new finds by the selected scouts count. A checklist find contributes when it checks an outstanding target; one find can check both its color and vehicle type. All finds still earn their normal points and collection progress, even if they do not advance the challenge.</p>
-            <p>A challenge started during a trip belongs to that trip and stops when the trip ends; continuing that trip resumes an unfinished challenge. A challenge started outside a trip continues across trips. The creator can end an active challenge early. Use <strong>Start again</strong> on a completed or ended challenge to review a new one with progress starting at zero. Edits, deletions, and late offline synchronization can change the shared result.</p>
-          </details>
-          <details>
-            <summary>My Family Party is not syncing</summary>
-            <p>Confirm that each participant is signed in to the intended iCloud account and has joined the same Family Party. A scout claim or import may still need host approval. Keep the app open briefly after reconnecting and check its status in Party. Offline changes remain saved and are retried when service returns. Account changes and restored backups may require ownership to reconnect before sharing resumes.</p>
-          </details>
+        </div>
+      </section>
+
+      <section class="content-section" aria-labelledby="party">
+        <h2 id="party">Playing together</h2>
+        <div class="faq">
           <details id="family-play">
-            <summary>How do scouts play together?</summary>
-            <p>Credit each find to one scout. That scout keeps it in their personal collection, and its points add once to the party total. For road vehicles, follow the honor rule: log the same physical vehicle only once during a trip. Aircraft sightings can be logged repeatedly; each sighting remains eligible for points.</p>
-            <p>Party opens on <strong>This Week</strong>, with scouts ranked by points. Switch to <strong>All Time</strong> or <strong>Road Trip</strong> for the other views. Shared collection progress and cooperative Crew Challenges are separate from the weekly competition.</p>
-            <p>Play together on one device, or use an optional private Family Party to synchronize devices. A Family Party invitation connects devices; selecting scouts for a Crew Challenge sets who can contribute to that goal.</p>
+            <summary>How do we play together?</summary>
+            <p>Share one device or invite family through <strong>Party</strong> to play on separate devices using iCloud. Credit each find to one scout. It joins that scout’s collection and adds its points once to the party total. Switch between <strong>This Week</strong>, <strong>Road Trip</strong>, and <strong>All Time</strong> to compare progress.</p>
           </details>
-          <details>
-            <summary>What are the shared point milestones?</summary>
-            <p>The crew earns collectible plates at 100, 1,000, and 5,000 all-time party points when at least two scouts have contributed positive, confirmed points. Every contributing scout earns a copy; a later contributor becomes eligible after their first positive contribution. These plates celebrate progress and add no extra points. Editing, deleting, or reassigning finds can change eligibility.</p>
+          <details id="join">
+            <summary>Which scout should I choose when joining?</summary>
+            <p>Join with your own scout to share its history. If the group already has an unclaimed scout for you, request it. After host approval, confirming the claim <strong>permanently combines both histories</strong>, including finds logged while you waited. Leaving won’t undo this.</p>
+            <p>Other local scouts stay private unless selected and approved for import. Only the owner can change a claimed scout’s name, avatar, or featured finds.</p>
           </details>
-          <details>
-            <summary>What does Scoring engine <span data-game-fact="scoring.releaseVersion">1</span> mean?</summary>
-            <p>Scoring engine <span data-game-fact="scoring.releaseVersion">1</span> is the first public scoring release. Its number is separate from the app version shown in the App Store. Rules and a find’s score breakdown show the customer scoring version; development revisions do not count as customer releases.</p>
+          <details id="sync">
+            <summary>Why is a scout or find missing on another device?</summary>
+            <p>Update both devices, check the iCloud account on each, and open <strong>Party</strong>. Make sure both joined the same Family Party. Two groups with the same name are still separate. Check for pending approvals and let both apps sync online. If you’re already in another group, <a href="#leave">review what happens when you leave</a> before accepting a new invitation.</p>
+            <p>Changing iCloud accounts pauses the previous account’s uploads. Switch back to finish them. Your selected scout and logging location stay local to each device. A private backup alone won’t sync a party.</p>
           </details>
-          <details>
-            <summary>What happens to older pre-release party progress?</summary>
-            <p>The app removes retired competitive challenges and recalculates awards from supported finds and cooperative challenges when data is opened, restored, or synchronized. A legacy find credited to several scouts keeps one owner: the first credited scout alphabetically by name. The find remains saved and belongs to that scout’s personal collection. Its points count once toward the party total. Update every participating device to use the same rules.</p>
+          <details id="leave">
+            <summary>What happens when someone leaves?</summary>
+            <p>Connect first so pending finds can sync. You keep your personal collection. Previously shared history may remain read-only, and copies already shared stay with recipients. Rejoining reconnects your scout without duplicating the same saved finds.</p>
+            <p>Hosts can remove members in <strong>Party → Manage Group</strong>. Removed members need a new invitation. If you remove the only other member, the group ends and previous invitations stop working. When the host ends a group, everyone returns to their personal collection as devices reconnect.</p>
           </details>
-          <details>
-            <summary>How do I react to a find?</summary>
-            <p>In Updates, choose thumbs up, mind blown, laugh, love, angry, or applause below a find. Each scout has one reaction per find. Choose another to replace yours, or tap your selected reaction again to remove it. <strong>Who reacted</strong> shows the scouts and their choices.</p>
-            <p>Finds no longer have typed or preset comments. Pre-release test comments are removed when the updated app loads, restores, or synchronizes game data. Everyone in the party should update. For a conversation, choose <strong>Share find</strong> and select your messaging app.</p>
+          <details id="challenges">
+            <summary>How do we start a challenge?</summary>
+            <p>Choose <strong>Party → Crew Challenges → Create</strong>. Pick at least two scouts and review the goal before starting. Only their new finds count. In Crew Rally, everyone contributes toward one total. A challenge started during a trip pauses when that trip ends and resumes if you continue it.</p>
           </details>
-          <details>
-            <summary>How do I enable or change notifications?</summary>
-            <p>Open More → Notifications. Choose alerts for other scouts’ finds worth <strong>20+ points</strong> (the default), <strong>60+ points</strong>, <strong>100+ points</strong>, or <strong>Off</strong>. This is the find’s score, not its reaction count. New-scout alerts have a separate switch.</p>
-            <p><strong>Reaction summaries</strong> has its own switch and is on by default. About three hours after the first new reaction arrives on your device, one notification summarizes reactions to your finds. Later reactions update that summary without restarting the timer. Your own reactions are excluded; withdrawn reactions and reactions you view in <strong>Who reacted</strong> are removed from the pending summary once the app receives those changes. Tap a summary to open the corresponding finds.</p>
-            <p>Allow notifications when prompted. If permission is denied, use <strong>Open iOS Settings</strong>. CloudKit syncing, connectivity, Focus, and other iOS settings affect delivery and timing; updates may not arrive while the app is closed.</p>
+          <details id="weekly">
+            <summary>Who wins the weekly plate?</summary>
+            <p>The week ends as Monday begins in the time zone shown in Party. At least two scouts must score above zero. The highest score wins a dated plate. Tied leaders each get one. Check the Glovebox for your latest win. Late finds and edits can change the standings.</p>
           </details>
-          <details>
-            <summary>A scout or find is missing on another device</summary>
-            <p>First verify that both devices joined the same shared Family Party—not two separately created parties. Then check the sync status in the Party tab and allow both devices time to reconnect. The current scout selection, preferred location method, and saved logging location intentionally stay local to each device. A private iCloud backup is a recovery copy, not a live Family Party connection.</p>
+          <details id="notifications">
+            <summary>How do I change reactions or alerts?</summary>
+            <p>Tap a reaction under a find in <strong>Updates</strong>. Choose another to replace it or tap it again to remove it. Open <strong>Who reacted</strong> to see everyone’s choices.</p>
+            <p>In <strong>More → Notifications</strong>, set a minimum score for find alerts or turn them off. Choose reaction summaries, new-scout alerts, and weekly recaps separately. If alerts are missing, check iOS permissions and Focus. Monday recaps can be missed if the app hasn’t run or synced.</p>
           </details>
-          <details>
-            <summary>How do I protect or move my data?</summary>
-            <p>Automatic private iCloud backups are enabled when iCloud is available. In More → Data &amp; recovery → iCloud Backup, check the last successful backup, back up now, turn automatic backups on or off, or choose an earlier recovery copy. A fresh installation using the same iCloud account checks for saved progress automatically. If this device already has progress, choose whether to restore a cloud copy or keep the local game. Cloud restores disconnect Family Party on this device; you can rejoin from Party. Wait for Family Party sync to finish before restoring.</p>
-            <p>If iCloud is full, local play continues, but new progress is not protected by a cloud backup until an upload succeeds. Free up space, upgrade your iCloud storage through Apple, or export a backup to a computer or another storage provider. Copies in iCloud Drive also use iCloud storage. An erase can lose changes made since the last successful backup.</p>
-            <p>In the More tab, choose Back Up Data and save the resulting <code>.fffbackup</code> file somewhere you control. Restore Backup validates a selected file before replacing data on the device. Create a fresh backup before restoring another one.</p>
+        </div>
+      </section>
+
+      <section class="content-section" aria-labelledby="access">
+        <h2 id="access">Purchases and recovery</h2>
+        <div class="faq">
+          <details id="purchase">
+            <summary>What’s free? What does Full Game unlock?</summary>
+            <p>Start with <span data-game-fact="access.freeFindLimit">20</span> saved finds per logging account and one trip. A grouped find counts once. Logging for another scout uses your allowance. Receiving someone else’s finds doesn’t. Deleting finds, switching groups, or restoring a backup won’t reset the limit.</p>
+            <p>Collections, profiles, and backups stay free. You can also view and edit existing finds or join by invitation for free. A one-time <strong>Full Game</strong> purchase unlocks unlimited finds and trips and lets you host a Family Party. No subscription or ads.</p>
           </details>
-          <details>
-            <summary>Why does a find show only a city or region?</summary>
-            <p>This is intentional. Automatic GPS is used temporarily for scoring, but the exact coordinates are discarded. The saved find keeps only a coarse place label and the information needed to explain its score.</p>
+          <details id="restore-purchase">
+            <summary>How do I restore a purchase?</summary>
+            <p>Connect to the internet and open <strong>More → Unlock the Full Game → Restore Purchase</strong>. Use the purchasing Apple Account or an eligible Apple Family Sharing account. Joining a Family Party in the game doesn’t share the purchase.</p>
           </details>
-          <details>
-            <summary>Can I correct or remove a find?</summary>
-            <p>Open the previous find to edit it when your account has permission. You can also delete a find you are allowed to manage; it is removed from its trip, credited scout profiles, and collections as changes synchronize. Totals, challenge progress, highlights, and earned achievement plates update from remaining finds. Previously exported or retained copies are not recalled. Consider creating a backup before making a large change.</p>
+          <details id="backups">
+            <summary>How do I protect my progress or move devices?</summary>
+            <p><strong>Before erasing or replacing a device</strong>, check the last successful upload in <strong>More → Data &amp; recovery → iCloud Backup</strong>. Automatic backups are on by default when iCloud is available. If storage is full, free up space or choose <strong>Back Up Data</strong> in More and save the <code>.fffbackup</code> file elsewhere.</p>
+            <p>A fresh installation checks the same iCloud account for backups. To replace existing progress, let your party sync and save a fresh backup first. Then choose an iCloud copy or use <strong>Restore Backup</strong> for a file. Restoring from iCloud disconnects this device from Family Party. Rejoin from Party.</p>
           </details>
         </div>
       </section>
 
       <section class="content-section" aria-labelledby="contact">
         <h2 id="contact">Contact support</h2>
-        <p>Email <a href="mailto:farfetchedfindssupport@gmail.com?subject=Farfetched%20Finds%20Support">farfetchedfindssupport@gmail.com</a>. Include:</p>
-        <ul>
-          <li>Your iPhone or iPad model and iOS version.</li>
-          <li>The Farfetched Finds version shown in Settings or the App Store.</li>
-          <li>The steps you took, what you expected, and what happened.</li>
-          <li>A screenshot if it explains the issue and contains no private information.</li>
-        </ul>
-        <div class="callout warning">
-          <strong>Protect your family’s privacy.</strong> Do not attach backup files or include scout names, exact locations, iCloud invitation links, or other personal information unless it is necessary to resolve the issue.
-        </div>
+        <p>Email <a href="mailto:farfetchedfindssupport@gmail.com?subject=Farfetched%20Finds%20Support">farfetchedfindssupport@gmail.com</a> with your device model, iOS or iPadOS version, app version, and what happened. Include the steps and any error message. If a screenshot helps, hide private details first.</p>
+        <div class="callout">Leave out backups, scout names, plate numbers, precise locations, and invitation links.</div>
       </section>
 
       <section class="content-section" aria-labelledby="artwork-rights">
         <h2 id="artwork-rights">Plate artwork and rights concerns</h2>
-        <p>Plate designs, artwork, seals, logos, and trademarks belong to their respective rights holders. Farfetched Finds is an independent spotting game and is not affiliated with or endorsed by any issuing authority or rights holder.</p>
-        <p>Plate images help identify and record finds. They include older designs and edited artwork and may differ from plates currently issued. Open <strong>More → Plate Artwork &amp; Rights</strong> in the app for source-photo credits, license links, modification notices, and each artwork reference. A source-photo license does not necessarily grant rights in the designs or marks depicted. Farfetched Finds offers its contributions to CC BY and CC BY-SA image adaptations under the same license shown for the source; those image licenses do not cover the app’s code or unrelated content.</p>
-        <p>If you hold or represent rights in an image or depicted design, email <a href="mailto:farfetchedfindssupport@gmail.com?subject=Farfetched%20Finds%20artwork%20rights%20concern">farfetchedfindssupport@gmail.com</a> with:</p>
-        <ul>
-          <li>The artwork reference from the app, or the issuing region and design. Include a screenshot or source link if needed to identify it.</li>
-          <li>The work or mark concerned, the rights you hold, and your authority to act for the rights holder if applicable.</li>
-          <li>The correction or other action you request and contact information for a reply.</li>
-          <li>The app version if the concern relates to an image in the app.</li>
-        </ul>
-        <p>We review notices promptly and may request clarification. When a concern is substantiated, we will take appropriate action, which may include correcting attribution, replacing artwork with a generic representation, or removing the artwork. We will explain the action and its expected timing in our reply.</p>
-        <p>Artwork changes are delivered in app updates. Previously installed versions and saved images may retain earlier artwork. Replacing an illustration does not require deleting players’ finds or collection progress.</p>
-        <p>Please omit private gameplay or family information. The report links open your email app; Farfetched Finds does not automatically attach finds, backups, photos, or account data.</p>
+        <p>Plate designs, artwork, seals, and trademarks belong to their respective owners. Farfetched Finds is independent and has no affiliation with or endorsement from issuing authorities or rights holders. Illustrations may show older or edited designs.</p>
+        <p>See <strong>More → Plate Artwork &amp; Rights</strong> for image references, source credits, licenses, and changes. Photo licenses may exclude depicted designs and marks. Our contributions to CC BY and CC BY-SA adaptations carry the source image’s license. Those licenses don’t cover app code or unrelated content.</p>
+        <p>To report a concern, email <a href="mailto:farfetchedfindssupport@gmail.com?subject=Farfetched%20Finds%20artwork%20rights%20concern">farfetchedfindssupport@gmail.com</a>. Include the artwork reference or region and design, app version, work or mark, your rights or authority to act, requested action, and contact details. No game data is attached automatically.</p>
+        <p>We review notices promptly and may ask for details. For substantiated concerns, we’ll explain the action and timing. Corrections, replacements, or removals arrive in app updates. Older installations and saved images may keep previous artwork.</p>
       </section>
 
       <section class="content-section" aria-labelledby="safety">
         <h2 id="safety">Road safety</h2>
-        <p>Keep your attention on the road. Use the on-screen controls as a passenger or while safely parked. Siri offers a hands-free logging option, but hands-free use can still distract and is subject to local rules. Do not look for plates, review finds, or correct details on screen while driving.</p>
+        <p>Use the screen only as a passenger or while safely parked. Drivers should keep their eyes on the road and leave spotting to passengers. Even hands-free requests can distract. Use Siri only when safe and permitted.</p>
       </section>
     </main>
 

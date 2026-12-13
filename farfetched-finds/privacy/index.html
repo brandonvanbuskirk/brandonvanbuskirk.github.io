@@ -39,123 +39,72 @@
     <main class="page-shell" id="main">
       <header class="page-intro">
         <p class="eyebrow">Privacy Policy</p>
-        <h1>Your road-trip memories belong to you.</h1>
-        <p class="lede">Farfetched Finds is designed to work without advertising, behavioral tracking, or a developer-operated account system.</p>
-        <p class="updated">Effective December 10, 2026 · Version 2.4</p>
+        <h1>Your game, your data</h1>
+        <p class="lede">See what you save, what others can see, and how to remove your data.</p>
+        <p class="updated">Effective December 12, 2026 · Version 2.5</p>
       </header>
 
       <section class="content-section" aria-labelledby="summary">
-        <h2 id="summary">The short version</h2>
-        <div class="callout">
-          <strong>Farfetched Finds does not save exact GPS coordinates or vehicle photos.</strong> Gameplay data is saved on your device and, when iCloud is available, automatically backed up to your private iCloud account. You can turn automatic backups off in More → Data &amp; recovery → iCloud Backup. Sharing through another app or a private iCloud Family Party remains optional.
-        </div>
-        <p>The app has no third-party advertising or analytics SDKs and does not sell personal information.</p>
-        <p>This revision explains optional plate characters and confirmations, aircraft scoring inputs, weekly standings, and recap notifications. These features use on-device storage and Apple services; the app has no developer-operated account database or background location recorder.</p>
+        <h2 id="summary">At a glance</h2>
+        <div class="callout"><strong>Farfetched Finds does not save exact GPS coordinates or vehicle photos.</strong> Your game lives on your device. When iCloud is available, private backups are on by default. You choose whether to share with a Family Party or another app. <a href="#retention">Manage or delete backups</a>.</div>
+        <p>The app has no ads, third-party analytics, or cross-app tracking. It does not sell personal information. You don’t need a separate account with the developer.</p>
       </section>
 
       <section class="content-section" aria-labelledby="data-used">
-        <h2 id="data-used">Information the app uses</h2>
-        <h3>Gameplay and profile information</h3>
-        <p>Plate characters are optional. If you enter a whole or partial license-plate sequence, the app saves those characters and the resulting hand award with the find. They are included in backups and in shared find records under the same access controls as the find. Winning character cards can appear in Updates and in a find you choose to share. You can remove the entered characters by editing the find, or delete the find. Removing current data does not change a backup or exported image you already made.</p>
-        <p>The app also saves your vanity selection and any confirmation that matching characters were adjacent or that a sequence was adjacent and ordered. These confirmations affect the hand award and follow the same backup, sharing, editing, and deletion rules as the find.</p>
-        <p>Aircraft finds save the selected type, quantity, time, coarse place, awarded points, and derived scoring context. That context can include the local awards for other aircraft types, scoring-policy identifiers, and location-adjustment indicators so an unknown plane can be identified later without retaining exact GPS coordinates.</p>
-        <p>Weekly standings and dated champion plates are calculated from saved finds and the party’s fixed timezone. The app retains week identifiers and local recap-delivery state to avoid repeated notifications. Recaps can contain scout names, winning points, collectible plates, and progress highlights; they may appear on your lock screen according to your notification settings. Editing or synchronizing history can change the result.</p>
-        <p>The app saves the information you enter or select, including scout names, selected built-in profile avatars or initials, trip names, plate jurisdictions and designs, vehicle details, find times, coarse place labels, scores, reactions attached to finds, profile showcases (including the finds chosen for the five display plates), and archived trips.</p>
-        <p>Crew Challenges also save their names, types, targets, participating scouts, creator, start time, trip association, rules revision, excluded earlier find identifiers, and cancellation information.</p>
-        <p>Shared challenge progress and completion, scout contributions, party point milestones, earned achievement plates, and Active Trip highlights are calculated on the device from saved game data. Editing or deleting a find can change those results. Profile display selections and whether a profile tip has been dismissed are saved with the profile. Each find has one credited scout. When opening, restoring, or synchronizing older pre-release data, the app removes retired competitive challenges and assigns a multi-scout find to the first credited scout alphabetically by name. The find is retained; contributions, personal collections, and awards are recalculated for its single owner. Earlier backup files may still contain the old records until restored. Offline logging and legacy drive records are described below.</p>
-
+        <h2 id="data-used">What your game remembers</h2>
+        <h3>Scouts, trips, and finds</h3>
+        <p>The app saves scout names, built-in avatars or initials, featured finds, trips, challenges, settings, and reactions. A find can include the scout, time, approximate place, plate origin and design, vehicle or aircraft details, quantity, points, and awards. The app uses these records to show your history, collections, and standings.</p>
+        <p><strong>Plate characters are optional.</strong> Full or partial entries, the vanity plate choice, confirmations about adjacent or ordered characters, and the winning hand stay with the find. They can appear in backups and shared records. Check the cards before sharing an image. You can clear the characters by editing the find or delete the find if you have permission.</p>
         <h3>Location</h3>
-        <p>Shipping-based scores also retain derived sea and inland-access distances, representative port identifiers, an estimated or published transport price, the transport model version, and a coarse island or road-network identifier when needed. Design scoring may also retain a coarse state, zone, or local-area identifier and regional model information, so the score can be reproduced. These scoring inputs contain no GPS latitude or longitude. They let the app reproduce a find’s score after saving, editing, restoring, or synchronizing it.</p>
-        <p>If you choose Automatic GPS, the app requests a one-time location while you log a find. It uses that location on the device to calculate distance, produce a coarse city or region label, and rank nearby plate shortcuts in Quick Log. The exact latitude and longitude are then discarded and are not written to the saved find or its backup. The saved find may include the coarse place or region, the location accuracy measurement, the distance used for scoring, and the scoring model and its breakdown. Pre-launch scoring updates can recalculate finds from the saved distance and coarse destination region without reconstructing the original GPS coordinates.</p>
-        <p>If you choose City / Region, the app uses the approximate center of the place you select from its bundled offline place catalog on the device to calculate distance and rank nearby plate shortcuts in Quick Log. It does not request the device’s GPS location for that find, and the exact center coordinates are not written to the saved find or its backup.</p>
-
-        <h3>Photos</h3>
-        <p>Scout profiles use a built-in avatar collection or the first letter of the scout’s name. Taking or saving photos of vehicles or license plates is not part of the app.</p>
-
-        <h3>iCloud status</h3>
-        <p>The app checks whether iCloud is available for automatic private backups, account ownership, the free-find allowance, and Family Party synchronization. Apple handles sign-in; Farfetched Finds does not create a separate username or password. The app stores opaque account and scout identifiers, links between an account and its claimed scout, the original logging account for a find, group membership and permissions, join and claim requests, approvals, import and merge receipts, and queued synchronization operations. These records identify who owns, logged, or may change shared data and keep account changes from moving one person’s pending work into another account.</p>
-        <h3>Free allowance and purchases</h3>
-        <p>The free allowance counts accepted finds by the account that logged them, including finds credited to another scout. Finds received from other members do not consume that account’s allowance. The app stores usage locally and, when the account is verified and iCloud is available, in its private CloudKit database. The usage record retains up to 20 distinct accepted find identifiers so editing, deleting, changing groups, or restoring an older backup does not reset the allowance. Delayed synchronization can reconcile usage from more than one device.</p>
-        <p>Apple processes Full Game payments. StoreKit verifies purchase and eligible Family Sharing entitlements; the developer does not receive payment-card details. Purchase entitlements are not included in game backups or Family Party snapshots. Apple’s purchase and refund records are subject to Apple’s own retention and privacy practices.</p>
-        <h3>Siri and Shortcuts</h3>
-        <p>When you ask Siri or run a shortcut to log a find, Apple handles speech recognition and action routing. Farfetched Finds receives the resolved action fields, such as plate origin, vehicle, color, quantity, and optional location. It does not receive or store a recording or transcript of the original Siri request. The find uses the same saved gameplay data and permissions as a find entered in the app, including the current scout and the saved coarse logging location. Siri does not add background GPS tracking. Apple may process Siri requests under its own privacy practices.</p>
-        <h3>Offline logging and older drive records</h3>
-        <p>The app remembers a city/region label, a region identifier when available, and the time the place was selected or refreshed for offline logging. The saved place can come from a manual selection or the coarse location of a GPS-scored find. When upgrading an older save, the app can initialize it from the most recent find with a usable place. These saved location details contain no exact coordinates and may be included in game backups and Family Party snapshots. Incoming party data does not replace the logging location used on this device.</p>
-        <p>When reusing that place, the app reconstructs an approximate catalog center in memory to calculate points immediately. The saved place does not track movement; you can change it in Quick Log. New finds require a location. Playing and scoring do not require a Family Party connection. If Family Party is enabled, reconnecting sends the saved find and its awarded score; it does not calculate a new score from the device’s later location. Delivery status is separate from the score already awarded.</p>
-        <p>The parent-location recorder and automatic drive matching have been removed. The app no longer records background drive checkpoints or writes a drive journal. Older finds without locations require a manual city selection. Existing coarse drive records in older saves, backups, or party snapshots remain readable and may reveal cities/regions, times, and selected travelers. They are retained for history compatibility and do not assign new scores.</p>
-
+        <p>With your permission, <strong>Automatic GPS</strong> requests a one-time location while you log a find. The app uses it on your device to score the find and suggest nearby plate shortcuts in Quick Log, then discards the exact latitude and longitude. <strong>City / Region</strong> uses the approximate center of a place you choose without requesting GPS. Neither your find nor its backup stores those coordinates.</p>
+        <p>The app remembers a city or region and when it was set for offline use. To explain or recalculate a score, the app may save location accuracy, approximate areas, distances, travel estimates, and local point values for different aircraft types. The app does not track you in the background. Change the saved place in Quick Log or revoke location access in iOS Settings and choose a city manually.</p>
       </section>
 
       <section class="content-section" aria-labelledby="use">
-        <h2 id="use">How information is used</h2>
-        <ul>
-          <li>Calculate and explain scores.</li>
-          <li>Display finds, collections, shared party totals, scout contributions, cooperative challenges, profiles, and trip history.</li>
-          <li>Save and restore app data on your device.</li>
-          <li>Synchronize a Family Party when its owner explicitly enables iCloud sharing.</li>
-          <li>Deliver optional notifications for new Family Party activity, such as a qualifying find, a reaction summary, or a new scout.</li>
-          <li>Automatically back up progress to your private iCloud account while automatic backups are enabled, and create exported files or sharing items when you request them.</li>
-        </ul>
-        <p>The app does not use this information for advertising, cross-app tracking, credit decisions, or data brokerage.</p>
+        <h2 id="use">Apple services and permissions</h2>
+        <h3>Accounts and purchases</h3>
+        <p>Apple provides iCloud, location services, Siri, notifications, and sharing. It handles sign-in, payments, refunds, and purchase verification under its <a href="https://www.apple.com/legal/privacy/en-ww/">privacy policy</a>. The developer receives no payment card details. The app uses account and scout identifiers to manage ownership, permissions, and sharing.</p>
+        <p>To track the free allowance, the app retains up to <span data-game-fact="access.freeFindLimit">20</span> find identifiers per logging account on the device and, when verified and available, in private iCloud storage. Deleting a find, restoring a backup, or changing groups doesn’t reset usage.</p>
+        <h3>Siri and Shortcuts</h3>
+        <p>If you use Siri, Apple processes your request. Farfetched Finds receives action details such as the plate origin, vehicle, color, quantity, or place. It receives no voice recording or transcript. Siri uses your current scout and saved place. The same sharing rules apply.</p>
+        <p>iOS protects your game and local recovery copy until the first unlock after a restart. After that, permitted Siri actions can access them while the device is locked.</p>
+        <h3>Notifications</h3>
+        <p>With permission, alerts and weekly recaps may show scout names, plate origins, points, reactions, and achievements on your Lock Screen. The app keeps delivery preferences and status on your device. Choose alerts in <strong>More → Notifications</strong> or disable them in iOS Settings.</p>
       </section>
 
       <section class="content-section" aria-labelledby="storage-sharing">
-        <h2 id="storage-sharing">Storage and sharing</h2>
-        <h3>On your device</h3>
-        <p>Gameplay data, including reactions attached to finds, is stored in the app’s private Application Support area. The main gameplay save and its recovery copy use iOS file protection until the first unlock after a restart. After that first unlock, these files remain available while the device is locked so permitted Siri actions can log finds. Other backup and synchronization staging files use Complete File Protection. The app keeps a local recovery copy so it can restore the most recent valid save if the primary file becomes damaged.</p>
-
-        <h3>Automatic private iCloud backups</h3>
-        <p>Automatic backups are enabled by default when iCloud is available, independently of Family Party and the Full Game purchase. They contain your saved game data, including scout profiles and selected built-in avatars or initials, finds, reactions, trips, challenges, settings, and any retained legacy drive records. They can also contain account/scout ownership links, group-operation checkpoints, and history-merge records needed to recover the game. They exclude exact coordinates and purchase entitlements. Backup metadata includes a random installation identifier, device type, creation time, find and scout counts, and checksums. Apple stores these records in your private CloudKit database using your iCloud storage allowance; they are not shared with Family Party participants.</p>
-        <p>A fresh installation checks for existing backups before uploading new progress. If progress already exists on the device, recovery requires your choice. Restoring a cloud copy disconnects Family Party on this device without deleting or changing the family's shared records. A manual cloud restore also keeps an exportable local copy of the progress it replaces. Backups do not provide live synchronization between independent installations.</p>
-        <p>If iCloud storage is full or connectivity is unavailable, the app keeps local progress and retries backups later. Only successfully uploaded progress is protected against a device erase. The More tab shows backup status and the last successful backup.</p>
-
-        <h3>iCloud Family Party</h3>
-        <p>Family Party sharing is optional. Accounts own their claimed scouts, and sharing uses private and shared CloudKit records in participants’ iCloud accounts. Shared data can include scout names and avatars, profile displays, finds and original logger identifiers, coarse places and find times, trips, challenges, reactions, membership, approvals, and history-merge records. Invited participants can see shared progress; the app limits changes according to account ownership, who logged or received a find, and group permissions. The host does not automatically own everyone’s personal history.</p>
-        <p>Reactions attached to shared finds may synchronize through the optional Family Party and can be seen by invited participants. Only the app’s fixed reaction choices are available, with one choice per scout per find. Farfetched Finds does not publish them to a public feed. Typed and preset comments are no longer available. Golf-cart finds from pre-release versions are also retired and removed from active game data when it is loaded, restored, or synchronized; older exported backups may retain them. The updated app removes pre-release test comments when loading, restoring, or synchronizing game data. Older backup files may still contain those comments; restoring a backup removes them from the active game. This change does not introduce a developer-operated reporting service or send reactions to the developer.</p>
-        <p>Crew Challenges and retained legacy drive records also synchronize through Family Party. Incoming party data does not replace this device’s current-scout selection, onboarding status, preferred location method, or saved logging location. Local delivery status records which finds still need a successful party upload.</p>
-
-        <h3>History merges and leaving a group</h3>
-        <p>Joining with your own scout shares its history. Claiming an unclaimed group scout requires approval and confirmation and permanently combines its group history with your personal history, including finds logged while approval was pending. Imports of other local scouts require a separate selection and host approval; unselected collections remain private. Merge records preserve original find identifiers and logger information and prevent the same saved find from being counted twice.</p>
-        <p>Leaving, removal, or a host ending a group can preserve previously shared history in personal collections. Retained group finds may be read-only while a person is away. Access changes are applied as devices reconnect and do not recall copies already downloaded, backed up, exported, or merged. A departed member is not guaranteed later uploads. Signing into a different iCloud account pauses the previous account’s pending sharing work; restored data must reconnect to current ownership before sharing resumes.</p>
-        <h3>Backups and the system share sheet</h3>
-        <p>You can export a backup containing scouts, finds and their reactions, profiles, trips, challenges, and any retained legacy drive records. The backup does not include exact coordinates or the Full Game purchase entitlement. You decide where that file is saved and who can access it. When you share a find, rendered profile, or trip poster, Apple’s system share sheet sends it only to the destination you choose. A find’s coarse location is excluded by default and added only if you turn on the location option before sharing. Profile images and trip posters can contain scout names, selected built-in avatars or initials, trip details, and achievements; review the item before choosing its destination.</p>
-
-        <h3>Apple services</h3>
-        <p>CloudKit, iCloud sharing, background CloudKit notifications, user-visible notifications, Siri and Shortcuts, location permission, and the share sheet are Apple services governed by Apple’s privacy practices. If you allow notifications, an alert may show a scout name, plate jurisdiction, score, or reaction and scout counts on the Lock Screen or other surfaces controlled by iOS. Notification previews do not include exact location. Reaction-summary preferences and bookkeeping are stored on your device; this includes find, scout, and reaction identifiers and the scheduled summary time. No non-Apple analytics, advertising, or social-network SDK is included in the app.</p>
+        <h2 id="storage-sharing">Who can see your data</h2>
+        <h3>Private iCloud backups</h3>
+        <p>Apple stores backups in your private iCloud space, separate from Family Party and available without a purchase. They include game records, settings, ownership and merge history, a random installation identifier, device type, backup time, and record counts. Backups exclude purchase entitlements. Restore purchases through Apple. Party members cannot access your private backups.</p>
+        <h3>Optional iCloud Family Party</h3>
+        <p>Joining with your scout shares that scout’s history with invited members. They can see profiles, finds and their reactions, approximate places and times, trips, challenges, and progress. There’s no public feed. Apple’s iCloud service also syncs membership, requests, approvals, who logged each find, and merge records to manage access and prevent duplicates.</p>
+        <p><strong>Confirming a claim after host approval permanently combines your history with that scout’s group history.</strong> Other local scouts are shared only if selected and approved. Editing depends on ownership, who logged or received a find, and group permissions. Switching iCloud accounts pauses the previous account’s pending uploads.</p>
+        <h3>Files and images you share</h3>
+        <p>You choose the destination in Apple’s share sheet. A shared find image omits location by default. Profiles and trip posters can show names, avatars, trip details, and achievements. Exported backups include game history and approximate places. Review what you send and who can access it.</p>
       </section>
 
       <section class="content-section" aria-labelledby="retention">
-        <h2 id="retention">Retention, deletion, and choices</h2>
-        <ul>
-          <li>You can deny or revoke location access at any time in iOS Settings and continue using manual City / Region entry.</li>
-          <li>You can change the saved city/region in Quick Log. Legacy drive records remain in existing game data and copies already shared or exported; there is no separate control to delete one old drive’s checkpoints.</li>
-          <li>You can deny or revoke notification permission in iOS Settings. When permission is enabled, More → Notifications lets you choose a minimum find score of 20 (default), 60, or 100 points, or turn find alerts off. Reaction summaries and new-scout alerts have separate switches. Reaction summaries are on by default, subject to notification permission.</li>
-          <li>You can choose a built-in avatar or use a scout’s initial instead.</li>
-          <li>You can edit or delete finds when your account has permission and change your owned scout’s featured finds. Scores, collections, challenges, highlights, and achievement plates update from the remaining game data as changes synchronize. Ending a trip can archive its history. Deleting a find does not reset trial usage or recall previously retained or exported copies.</li>
-          <li>Automatic backups retain up to ten recovery copies per installation: three recent versions and up to seven older daily checkpoints. Copies from other installations remain until you remove the cloud data. Earlier copies may contain finds or profiles you later deleted. Turning automatic backups off stops new uploads but keeps existing cloud copies. To remove them, turn backups off and use Apple’s iCloud storage controls for Farfetched Finds; removing all app cloud data can also affect Family Party records.</li>
-          <li>Deleting the app removes its on-device data, subject to device backups managed by you or Apple. Private iCloud recovery copies remain until removed using iCloud controls. Backup files you exported remain wherever you saved them until you delete them there.</li>
-          <li>Private and shared CloudKit records remain in the applicable account until removed using the available app or Apple iCloud controls. Leaving or removing a participant changes future access as devices synchronize; it does not erase everyone’s retained personal history, previous backups, or exports. Permanent history merges are not undone by leaving a group.</li>
-        </ul>
-        <p>Because personal backups and Family Party records live in a user’s private or shared iCloud database rather than a customer database operated by the developer, the developer cannot directly retrieve or delete those private records for you. If you need help finding the applicable controls, visit <a href="../support/">Farfetched Finds Support</a>.</p>
+        <h2 id="retention">What stays and what you can delete</h2>
+        <p><strong>On this device.</strong> Edit or delete finds you manage. Changes sync to your party. Deleting the app removes local data. Device backups and private or shared iCloud records remain until you remove them separately through the app or iCloud. Delete exported files where you saved them.</p>
+        <p><strong>In iCloud.</strong> Each installation keeps up to ten recovery copies, three recent and seven older daily copies. They may contain deleted finds until replaced or removed. Copies from other installations can remain. Restoring a cloud copy disconnects this device from the party and leaves shared records intact.</p>
+        <p>Turn off automatic backups in <strong>More → Data &amp; recovery → iCloud Backup</strong> to stop new uploads. To delete existing copies, use Apple’s iCloud storage controls for Farfetched Finds. <strong>Removing all cloud data can also affect Family Party records.</strong> The developer cannot retrieve or delete your private or shared iCloud records for you.</p>
+        <p><strong>After leaving a party.</strong> Leaving, removal, or ending the group changes access as devices reconnect. Shared history can remain in personal collections, sometimes read-only. Leaving cannot undo a merge or recall downloaded, backed-up, or exported copies.</p>
+        <p><strong>Older games.</strong> Earlier drive records may still include cities, times, and travelers in saved games, backups, exports, and shared history. You can’t delete individual checkpoints. The app no longer records them.</p>
       </section>
 
       <section class="content-section" aria-labelledby="family">
         <h2 id="family">Family use</h2>
-        <p>Farfetched Finds is intended for families, but it does not require full legal names or exact locations. Parents and guardians should decide what information to enter for younger scouts and who may join a Family Party. Built-in avatars and initials are available for every scout.</p>
-        <div class="callout warning">
-          <strong>Road safety:</strong> Use on-screen controls as a passenger or while safely parked. Use Siri only when safe and permitted; hands-free interaction can still distract. Park before reviewing or correcting finds on screen.
-        </div>
+        <p>Parents and guardians can choose nicknames and built-in avatars for younger scouts. Decide together what to enter and whom to invite. Keep personal details out of scout and trip names.</p>
       </section>
 
       <section class="content-section" aria-labelledby="website">
         <h2 id="website">This website</h2>
-        <p>This support website does not use advertising, analytics scripts, contact forms, or tracking cookies. It is hosted by GitHub Pages. GitHub may process technical request information, such as an IP address, to provide and secure the hosting service under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
+        <p>This site has no advertising, analytics scripts, tracking cookies, or contact forms. GitHub Pages may process technical information such as your IP address to deliver and secure the site. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
       </section>
 
       <section class="content-section" aria-labelledby="changes-contact">
-        <h2 id="changes-contact">Policy changes and contact</h2>
-        <p>If the app’s data practices change, this policy will be updated and the effective date above will change. Material changes will be described clearly.</p>
-        <p>Questions about this policy can be emailed to <a href="mailto:farfetchedfindssupport@gmail.com?subject=Farfetched%20Finds%20Privacy">farfetchedfindssupport@gmail.com</a>. Please do not include scout names, exported backups, or precise location information unless it is necessary to answer your question.</p>
+        <h2 id="changes-contact">Policy updates and contact</h2>
+        <p>We’ll explain material changes here and update the effective date. For privacy questions, email <a href="mailto:farfetchedfindssupport@gmail.com?subject=Farfetched%20Finds%20Privacy">farfetchedfindssupport@gmail.com</a> or visit <a href="../support/">Support</a>. We use your email address and message to respond. Please omit scout names, backups, and precise locations.</p>
       </section>
     </main>
 
